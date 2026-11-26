@@ -30,7 +30,22 @@ touched by the biggest events, translation, build, push. Each stage is appended 
   in the inbox.
 - Stage 3, triage: Davide "Tutte e 24" (the two unconfirmed only if confirmed) and deltas on the Solomon Islands, Saudi
   Arabia and Libya. 22 portal rows plus the Nepal row applied; build OK, 10406 relations.
-- Stage 4, deltas: three Haiku (low) running on SLB, SAU, LBY.
+- Stage 4, deltas. Lesson of the week: the Haiku agents' standard web search does not yet index last week's news, so the
+  first three deltas found no source for the Ras Tanura hit, the Merkury strike or the Solomon treaty, although the
+  portal cited NBC, Reuters and AP; the coordinator read those articles in the browser pane, saved the facts in
+  `tools/briefs/{slb-nbc,sau-rastanura,lby-merkury}-2026-11-2x.md` (as done for Shenzhen) and relaunched with
+  `mode: extended`. Saudi Arabia: notes and reading on the 24 Nov second PIF-tower strike (11 wounded) and the 25 Nov
+  Ras Tanura attack (550,000 b/d refinery, four drones claimed intercepted), the Yanbu shift in the geography constraint,
+  two Houthi rows added (9-10 Nov East-West pipeline, 24 Nov tower); grades unchanged, no Saudi act toward Iran found.
+  Libya: reading on the Merkury strike, the refuelling agreement with Russia admitted by the east (a row, B), the letter to
+  the UN (no row: no type for a request), Ukrainian drone units in Misrata, Tripoli and Zawiya (AP); a new LBY -> UKR stance
+  at C graded partner by the agent without a source using that reading: for the review pass.
+- Davide, mid-cycle: "possiamo anche permetterci un buon sonnet, siamo pieni di token". So: Sonnet (high) on the USA card
+  after the midterms (three cycles without a concrete act) and on Kuwait (the 26 Nov drone deaths of two Rheinmetall
+  technicians, the card last verified 12 Oct); Sonnet on two backlog items without web: a borders check of Wikidata P47
+  against the Natural Earth geometry (Cameroon-DR Congo), and a CI job that runs the build and `node --check` on every push.
+  A review mandate for weekly deltas written (`tools/briefs/review-delta-mandate.md`, METHOD step 4): to run on the week's
+  cards once the deltas close.
 
 ## 2026-11-19 · W47, written step by step (tokens were short): Riyadh again, Estonia closes, Qatar-Turkey pact, Shenzhen pending
 
