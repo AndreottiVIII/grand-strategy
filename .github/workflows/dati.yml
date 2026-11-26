@@ -1,0 +1,48 @@
+name: Dati e JavaScript
+
+# Rete di sicurezza: a ogni push e pull request sul ramo main controlla che i dati si costruiscano,
+# che docs/data.json committato non sia vecchio e che il JavaScript non abbia errori di sintassi.
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  dati:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Costruzione dei dati
+        run: python tools/build.py
+      - name: docs/data.json e docs/actors aggiornati
+        # La build legge la data di oggi (campo "generated" e flag "stale"): la si ricostruisce con la data
+        # scritta nel data.json committato, cosi' il confronto non dipende dal giorno. docs/index.html e'
+        # escluso: la build riscrive il suo ?v= con l'ora corrente a ogni giro.
+        run: |
+          git checkout -- docs
+          python tools/ci_build_pinned.py
+          if [ -n "$(git status --porcelain docs/data.json docs/actors)" ]; then
+            git status --porcelain docs/data.json docs/actors
+            echo "::error::docs/data.json (o docs/actors) committato e' vecchio: lanciare 'python tools/build.py' e committare il risultato."
+            exit 1
+          fi
+
+  javascript:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Sintassi JavaScript
+        run: find docs -name '*.js' -not -path '*/vendor/*' -print0 | xargs -0 -n1 node --check
