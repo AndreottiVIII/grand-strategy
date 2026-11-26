@@ -1,0 +1,143 @@
+BORDERS CHECK: Wikidata P47 (borders.json) against land adjacency of Natural Earth 110m (docs/world.geojson)
+Tolerance 0.01 deg. Wikidata pairs 433; geometry pairs 308; agreeing 306.
+
+== SUSPECTS: in Wikidata, not in the geometry (80); gap = distance between the polygons in degrees ==
+Note: 110m misses tiny borders (Botswana-Zambia at Kazungula, Russia-North Korea) and Wikidata records some maritime 'borders'.
+A small gap (< 1 deg) is usually a real border too small for 110m or a strait; a large gap is false on a map.
+
+TTO-VEN  Trinidad and Tobago / Venezuela  gap 0.11 deg
+EGY-SAU  Egypt / Saudi Arabia  gap 0.11 deg
+DNK-SWE  Denmark / Sweden  gap 0.16 deg
+ESP-MAR  Spain / Morocco  gap 0.19 deg
+ALB-SRB  Albania / Serbia  gap 0.29 deg
+NGA-TCD  Nigeria / Chad  gap 0.32 deg
+IRN-KWT  Iran / Kuwait  gap 0.37 deg
+FRA-GBR  France / United Kingdom  gap 0.39 deg
+JPN-RUS  Japan / Russia  gap 0.44 deg
+PNG-SLB  Papua New Guinea / Solomon Islands  gap 0.52 deg
+FRA-NLD  France / Kingdom of the Netherlands  gap 0.60 deg
+IND-LKA  India / Sri Lanka  gap 0.61 deg
+EGY-PSE  Egypt / Palestine  gap 0.66 deg
+IRN-OMN  Iran / Oman  gap 0.67 deg
+ARE-IRN  United Arab Emirates / Iran  gap 0.96 deg
+DEU-SWE  Germany / Sweden  gap 0.98 deg
+CYP-TUR  Cyprus / Turkey  gap 0.98 deg
+BEL-GBR  Belgium / United Kingdom  gap 1.07 deg
+RUS-USA  Russia / United States  gap 1.07 deg
+BHS-USA  The Bahamas / United States  gap 1.08 deg
+DNK-NOR  Denmark / Norway  gap 1.21 deg
+DZA-ESP  Algeria / Spain  gap 1.30 deg
+AUS-PNG  Australia / Papua New Guinea  gap 1.34 deg
+IRN-SAU  Iran / Saudi Arabia  gap 1.39 deg
+MYS-PHL  Malaysia / Philippines  gap 1.44 deg
+POL-SWE  Poland / Sweden  gap 1.53 deg
+CHN-TWN  People's Republic of China / Taiwan  gap 1.61 deg
+LVA-POL  Latvia / Poland  gap 1.72 deg
+IRN-QAT  Iran / Qatar  gap 1.75 deg
+JPN-KOR  Japan / South Korea  gap 1.79 deg
+CUB-USA  Cuba / United States  gap 1.97 deg
+DZA-ITA  Algeria / Italy  gap 2.00 deg
+AFG-IND  Afghanistan / India  gap 2.10 deg
+AUS-IDN  Australia / Indonesia  gap 2.15 deg
+CYP-ISR  Cyprus / Israel  gap 2.20 deg
+IDN-THA  Indonesia / Thailand  gap 2.68 deg
+CHN-KOR  People's Republic of China / South Korea  gap 2.86 deg
+TUR-UKR  Turkey / Ukraine  gap 3.36 deg
+PHL-TWN  Philippines / Taiwan  gap 3.46 deg
+LVA-SWE  Latvia / Sweden  gap 3.85 deg
+IDN-PHL  Indonesia / Philippines  gap 3.95 deg
+MDG-MOZ  Madagascar / Mozambique  gap 3.98 deg
+RUS-SWE  Russia / Sweden  gap 4.07 deg
+LTU-SWE  Lithuania / Sweden  gap 4.32 deg
+DEU-GBR  Germany / United Kingdom  gap 4.40 deg
+EST-SWE  Estonia / Sweden  gap 4.64 deg
+AUS-TLS  Australia / Timor-Leste  gap 4.80 deg
+DOM-VEN  Dominican Republic / Venezuela  gap 5.63 deg
+DJI-SOM  Djibouti / Somalia  gap 5.65 deg
+SLB-VUT  Solomon Islands / Vanuatu  gap 5.69 deg
+FRA-VEN  France / Venezuela  gap 6.12 deg
+CHN-PHL  People's Republic of China / Philippines  gap 6.16 deg
+ESP-GBR  Spain / United Kingdom  gap 6.39 deg
+COL-NIC  Colombia / Nicaragua  gap 6.65 deg
+DNK-GBR  Denmark / United Kingdom  gap 7.01 deg
+CHN-JPN  People's Republic of China / Japan  gap 7.02 deg
+GBR-NOR  United Kingdom / Norway  gap 7.08 deg
+IDN-VNM  Indonesia / Vietnam  gap 7.40 deg
+HTI-USA  Haiti / United States  gap 8.89 deg
+ESP-MRT  Spain / Mauritania  gap 9.08 deg
+DOM-USA  Dominican Republic / United States  gap 10.27 deg
+JPN-TWN  Japan / Taiwan  gap 10.45 deg
+AUS-SLB  Australia / Solomon Islands  gap 13.82 deg
+JPN-PHL  Japan / Philippines  gap 15.12 deg
+PAN-USA  Panama / United States  gap 15.51 deg
+USA-VEN  United States / Venezuela  gap 15.99 deg
+IDN-IND  Indonesia / India  gap 16.18 deg
+FJI-SLB  Fiji / Solomon Islands  gap 16.41 deg
+AUS-VUT  Australia / Vanuatu  gap 16.92 deg
+AUS-NZL  Australia / New Zealand  gap 18.53 deg
+CYP-GBR  Cyprus / United Kingdom  gap 34.80 deg
+FRA-MDG  France / Madagascar  gap 66.71 deg
+GBR-VEN  United Kingdom / Venezuela  gap 68.27 deg
+CUB-GBR  Cuba / United Kingdom  gap 74.64 deg
+BHS-GBR  The Bahamas / United Kingdom  gap 74.67 deg
+NLD-VEN  Kingdom of the Netherlands / Venezuela  gap 76.32 deg
+GBR-JAM  United Kingdom / Jamaica  gap 77.46 deg
+ARG-GBR  Argentina / United Kingdom  gap 89.83 deg
+FRA-SLB  France / Solomon Islands  gap 154.85 deg
+JPN-USA  Japan / United States  gap 196.71 deg
+
+== MISSING: in the geometry, not in Wikidata (2) ==
+Note: 110m simplification can close small gaps (Cameroon-Niger and Egypt-Jordan have no land border in reality).
+
+CMR-NER  Cameroon / Niger
+EGY-JOR  Egypt / Jordan
+
+== NOT TESTABLE: Wikidata pairs with a state absent from the 110m geometry (47) ==
+
+AND-ESP  Andorra / Spain
+AND-FRA  Andorra / France
+ATG-GBR  Antigua and Barbuda / United Kingdom
+AUT-LIE  Austria / Liechtenstein
+BHR-IRN  Bahrain / Iran
+BHR-SAU  Bahrain / Saudi Arabia
+CHE-LIE  Switzerland / Liechtenstein
+COM-FRA  Comoros / France
+COM-MDG  Comoros / Madagascar
+COM-MOZ  Comoros / Mozambique
+COM-SYC  Comoros / Seychelles
+COM-TZA  Comoros / Tanzania
+DMA-VEN  Dominica / Venezuela
+FRA-KIR  France / Kiribati
+FRA-MCO  France / Monaco
+FRA-MUS  France / Mauritius
+FRA-SYC  France / Seychelles
+FSM-MHL  Federated States of Micronesia / Marshall Islands
+FSM-PLW  Federated States of Micronesia / Palau
+FSM-PNG  Federated States of Micronesia / Papua New Guinea
+FSM-USA  Federated States of Micronesia / United States
+GAB-STP  Gabon / São Tomé and Príncipe
+GBR-KNA  United Kingdom / Saint Kitts and Nevis
+GBR-MDV  United Kingdom / Maldives
+GNQ-STP  Equatorial Guinea / São Tomé and Príncipe
+GRD-VEN  Grenada / Venezuela
+IDN-PLW  Indonesia / Palau
+IDN-SGP  Indonesia / Singapore
+ITA-MLT  Italy / Malta
+ITA-SMR  Italy / San Marino
+ITA-VAT  Italy / Vatican City
+KIR-MHL  Kiribati / Marshall Islands
+KIR-USA  Kiribati / United States
+KNA-VEN  Saint Kitts and Nevis / Venezuela
+LCA-VEN  Saint Lucia / Venezuela
+MDG-SYC  Madagascar / Seychelles
+MDV-MUS  Maldives / Mauritius
+MHL-NRU  Marshall Islands / Nauru
+MHL-USA  Marshall Islands / United States
+MUS-SYC  Mauritius / Seychelles
+MYS-SGP  Malaysia / Singapore
+NGA-STP  Nigeria / São Tomé and Príncipe
+PHL-PLW  Philippines / Palau
+SYC-TZA  Seychelles / Tanzania
+TON-USA  Tonga / United States
+USA-WSM  United States / Samoa
+VCT-VEN  Saint Vincent and the Grenadines / Venezuela

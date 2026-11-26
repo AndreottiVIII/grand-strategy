@@ -4,13 +4,26 @@ batches of fifty (four calls for the whole world; the SPARQL endpoint timed out 
 
 Usage: python tools/datasets/borders.py        (from the repo root; needs the network)
 Writes data/datasets/wikidata/borders.json: {ISO3: [ISO3, ...]} for land and maritime borders as
-Wikidata records them, symmetrised (if A lists B, B gets A), only between states the atlas knows.
+Wikidata records them, symmetrised (if A lists B, B gets A), only between states the atlas knows,
+minus FALSE_PAIRS (errors found by comparing with the map geometry: tools/datasets/borders_check.py).
 """
 import json
 import sys
 import urllib.parse
 import urllib.request
 from pathlib import Path
+
+# Pairs Wikidata lists that are plainly false on a map (found with tools/datasets/borders_check.py, 2026-11-26).
+# Dropped when writing borders.json. Tiny real borders (Kazungula, Saint-Martin, Ceuta, Gibraltar, Lake Chad) and
+# maritime ones are kept: the check report lists them for a human.
+FALSE_PAIRS = {
+    ("CMR", "COD"),  # Cameroon - DR Congo: the Republic of the Congo and the Central African Republic lie between them
+    ("AGO", "GAB"),  # Angola - Gabon: the Republic of the Congo lies between Cabinda and Gabon, no land or sea frontier
+    ("POL", "ROU"),  # Poland - Romania: Ukraine lies between them
+    ("COD", "SDN"),  # DR Congo - Sudan: stale, true only before South Sudan seceded in 2011
+    ("KEN", "SDN"),  # Kenya - Sudan: stale, true only before 2011 (South Sudan lies between)
+    ("SDN", "UGA"),  # Sudan - Uganda: stale, true only before 2011 (South Sudan lies between)
+}
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 WD = ROOT / "data" / "datasets" / "wikidata"
@@ -35,7 +48,7 @@ for i in range(0, len(qs), 50):
                 b = q2iso.get(cl["mainsnak"]["datavalue"]["value"]["id"])
             except KeyError:
                 continue
-            if a and b and a != b:
+            if a and b and a != b and tuple(sorted((a, b))) not in FALSE_PAIRS:
                 borders[a].add(b)
                 borders[b].add(a)
     print(f"batch {i // 50 + 1}: {len(ents)} entities")
