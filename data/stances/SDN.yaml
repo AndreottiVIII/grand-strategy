@@ -406,9 +406,8 @@ stances:
   since: 2023-04
   last_verified: '2026-10-29'
   confidence: C
-  note: 'Qatar rejected the RSF''s parallel government (Mar 2025), pledged USD 50m for humanitarian response (Jun 2023), is reported to give discreet military help (Africa Intelligence, Oct 2025; at least
-    six Chinese warplanes per an Arab-language report) and in Nov 2025 Khartoum proposed Turkey and Qatar as mediators with the RSF. Thin evidence,
-    tier-3 only, the weapons claim tier 4. Bond none.'
+  note: Qatar rejected the RSF's parallel government (Mar 2025), pledged USD 50m for humanitarian response (Jun 2023), is reported to give discreet military help (Africa Intelligence, Oct 2025; at least
+    six Chinese warplanes per an Arab-language report) and in Nov 2025 Khartoum proposed Turkey and Qatar as mediators with the RSF. Thin evidence, tier-3 only, the weapons claim tier 4. Bond none.
   sources:
   - url: https://sudantribune.com/article298021/
     title: Saudi Arabia, Qatar, Kuwait reject parallel Sudan government plan
@@ -655,7 +654,10 @@ stances:
   since: 2025-02-20
   last_verified: '2026-10-16'
   confidence: C
-  note: 'Rival, cooling, from Khartoum''s side. Kenya hosted the founding charter of the RSF and its allies in February 2025; Sudan recalled its ambassador on 20 February 2025 and banned all Kenyan imports from 14 March 2025, a ban the embassy says is still in force in August 2026. Khartoum accuses Nairobi of undermining ties and of hosting its enemies, and Ruto''s claim that the ban was reversed is denied by the embassy, but Khartoum does not seek the end of the Kenyan state, so rival and not adversary. Cooling because the recall and the ban stand with no thaw reported. Bond none. Our reading from the structure (C).'
+  note: Rival, cooling, from Khartoum's side. Kenya hosted the founding charter of the RSF and its allies in February 2025; Sudan recalled its ambassador on 20 February 2025 and banned all Kenyan imports
+    from 14 March 2025, a ban the embassy says is still in force in August 2026. Khartoum accuses Nairobi of undermining ties and of hosting its enemies, and Ruto's claim that the ban was reversed is denied
+    by the embassy, but Khartoum does not seek the end of the Kenyan state, so rival and not adversary. Cooling because the recall and the ban stand with no thaw reported. Bond none. Our reading from the
+    structure (C).
   sources:
   - url: https://sudantribune.com/article297696/
     title: Sudan recalls Kenya envoy, accuses Ruto of undermining ties
@@ -676,4 +678,25 @@ stances:
     title: 'Sudan to Ruto: We still won''t trade with you'
     publisher: Nation (Kenya)
     date: 2025
+    tier: 3
+- toward: COD
+  grade: neutral
+  trend: stable
+  bond: unknown
+  since: 2026-02-14
+  last_verified: '2026-11-26'
+  confidence: C
+  reciprocal_of: COD
+  note: Sudan has not written its reading of Democratic Republic of the Congo; the atlas mirrors Democratic Republic of the Congo's 'neutral' reading as 'neutral' at low confidence, on the same evidence
+    (tools/reciprocate.py, 2026-11-26). Bond and trend are not assessed from this side.
+  sources:
+  - url: https://fr.allafrica.com/stories/202602140027.html
+    title: 'Soudan: Le Premier Ministre rencontre la Ministre des AE de la RDC'
+    publisher: AllAfrica (fr)
+    date: 2026-02-14
+    tier: 3
+  - url: https://acp.cd/nation/guerre-au-soudan-lambassadeur-soudanais-en-rdc-denonce-linaction-de-la-communaute-internationale/
+    title: 'Guerre au Soudan: l''ambassadeur soudanais en RDC denonce l''inaction de la communaute internationale'
+    publisher: Agence Congolaise de Presse
+    date: 2026-05
     tier: 3

@@ -1,50 +1,79 @@
 from: CMR
 relations:
-  # ---------- alignment ----------
-  - to: NGA
-    layer: alignment
-    type: treaty
-    summary: "The Greentree Agreement (2006) resolved the Bakassi Peninsula dispute with Nigeria: Nigerian troops fully withdrew, and the peninsula was transferred back to Cameroon's administration in August 2013."
-    since: '2006'
-    until: null
-    last_verified: '2026-10-16'
-    confidence: B
-    sources:
-      - {url: "https://www.loc.gov/lawweb/servlet/lloc_news?disp3_l205403677_text", title: "Cameroon; Nigeria: Bakassi Peninsula Transition Completed", publisher: "Library of Congress", date: "2013-08-13", tier: 1}
-
-  # ---------- dependency ----------
-  - to: CHN
-    layer: dependency
-    type: debt
-    summary: "China and Cameroon signed economic agreements in January 2007 giving more than USD 54 million in loans (VOA). No current figure was found; the value is the most recent one in the sources read and is from 2007, not current exposure."
-    since: '2007-01-31'
-    until: null
-    value: 54
-    unit: usd_million_loans_signed_2007
-    last_verified: '2026-10-16'
-    confidence: C
-    sources:
-      - {url: "http://voanews.com/english/archive/2007-01/2007-01-31-voa53.cfm", title: "China, Cameroon Sign Economic Agreements", publisher: "Voice of America", date: "2007-01-31", tier: 3}
-
-  # ---------- action ----------
-  - to: CHN
-    layer: action
-    type: agreement
-    summary: "Cameroon and China signed economic agreements in January 2007. The loans in the dependency row above are the sums these agreements gave (VOA)."
-    since: '2007-01-31'
-    until: null
-    last_verified: '2026-10-16'
-    confidence: C
-    sources:
-      - {url: "http://voanews.com/english/archive/2007-01/2007-01-31-voa53.cfm", title: "China, Cameroon Sign Economic Agreements", publisher: "Voice of America", date: "2007-01-31", tier: 3}
-
-  - to: nsa-boko-haram
-    layer: action
-    type: incident
-    summary: "The Institute for Security Studies reports in July 2021 that ISWAP takes aim at the state in Cameroon. Headline read only; the article body was not read, so confidence is C."
-    since: '2021-07-22'
-    until: null
-    last_verified: '2026-10-16'
-    confidence: C
-    sources:
-      - {url: "https://issafrica.org/iss-today/iswap-takes-aim-at-the-state-in-cameroon", title: "ISWAP takes aim at the state in Cameroon", publisher: "Institute for Security Studies (ISS)", date: "2021-07-22", tier: 2}
+- to: NGA
+  layer: alignment
+  type: treaty
+  summary: 'The Greentree Agreement (2006) resolved the Bakassi Peninsula dispute with Nigeria: Nigerian troops fully withdrew, and the peninsula was transferred back to Cameroon''s administration in August
+    2013.'
+  since: '2006'
+  until: null
+  last_verified: '2026-10-16'
+  confidence: B
+  sources:
+  - url: https://www.loc.gov/lawweb/servlet/lloc_news?disp3_l205403677_text
+    title: 'Cameroon; Nigeria: Bakassi Peninsula Transition Completed'
+    publisher: Library of Congress
+    date: '2013-08-13'
+    tier: 1
+- to: CHN
+  layer: dependency
+  type: debt
+  summary: China and Cameroon signed economic agreements in January 2007 giving more than USD 54 million in loans (VOA). No current figure was found; the value is the most recent one in the sources read
+    and is from 2007, not current exposure.
+  since: '2007-01-31'
+  until: null
+  value: 54
+  unit: usd_million_loans_signed_2007
+  last_verified: '2026-10-16'
+  confidence: C
+  sources:
+  - url: http://voanews.com/english/archive/2007-01/2007-01-31-voa53.cfm
+    title: China, Cameroon Sign Economic Agreements
+    publisher: Voice of America
+    date: '2007-01-31'
+    tier: 3
+- to: CHN
+  layer: action
+  type: agreement
+  summary: Cameroon and China signed economic agreements in January 2007. The loans in the dependency row above are the sums these agreements gave (VOA).
+  since: '2007-01-31'
+  until: null
+  last_verified: '2026-10-16'
+  confidence: C
+  sources:
+  - url: http://voanews.com/english/archive/2007-01/2007-01-31-voa53.cfm
+    title: China, Cameroon Sign Economic Agreements
+    publisher: Voice of America
+    date: '2007-01-31'
+    tier: 3
+- to: nsa-boko-haram
+  layer: action
+  type: incident
+  summary: The Institute for Security Studies reports in July 2021 that ISWAP takes aim at the state in Cameroon. Headline read only; the article body was not read, so confidence is C.
+  since: '2021-07-22'
+  until: null
+  last_verified: '2026-10-16'
+  confidence: C
+  sources:
+  - url: https://issafrica.org/iss-today/iswap-takes-aim-at-the-state-in-cameroon
+    title: ISWAP takes aim at the state in Cameroon
+    publisher: Institute for Security Studies (ISS)
+    date: '2021-07-22'
+    tier: 2
+- layer: alignment
+  type: treaty
+  summary: A defence partnership agreement signed in Yaounde on 4 September 2025 between the Central African Republic and Cameroon, to secure their common border.
+  since: '2025-09-04'
+  until: null
+  last_verified: '2026-11-26'
+  confidence: C
+  note: 'Written from the Cameroon card''s sources (reuse before researching): the CMR stance toward CAF carries the same single dated source, and CMR holds no relation row for the pact. The text of the
+    agreement is not found; the clause on mutual defence is not read.'
+  sources:
+  - url: https://fr.allafrica.com/stories/202509110145.html
+    title: Afrique Centrale - Cameroun-Centrafrique - Un nouvel accord de defense pour securiser la frontiere commune
+    publisher: AllAfrica (fr)
+    date: '2025-09-11'
+    tier: 3
+  to: CAF
+  mirrored_from: CAF
