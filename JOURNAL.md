@@ -58,6 +58,30 @@ touched by the biggest events, translation, build, push. Each stage is appended 
   `borders.py`: Cameroon-DR Congo and Angola-Gabon (Congo-Brazzaville in between), Poland-Romania (Ukraine in between),
   DR Congo-Sudan, Kenya-Sudan, Uganda-Sudan (pre-2011). Left to a human: Albania-Serbia (Kosovo), Afghanistan-India
   (Kashmir), Djibouti-Somalia (Somaliland), the maritime pairs.
+- United States (Sonnet, 8 calls): a reading paragraph dated 20-26 Nov (the lame-duck calendar, the 11 Dec funding
+  deadline, the envoys Witkoff and Kushner in Moscow on 12 Nov and the Dublin briefing of Zelensky the same day, the 20 Nov
+  news conference, NATO's answer to the Kh-101 in Poland), notes on RUS, UKR, IRN, two visit rows; no vote or act by the
+  new majorities found yet, no Taiwan or Korea rider in a verified source, no US statement on Poland, nothing on the Kuwait
+  deaths or Saudi oil. Review (Sonnet): the paragraph rewritten so it does not repeat the Shenzhen one, The American
+  Prospect moved to tier 4 and attributed where it stands alone, the HUN waiver row now says Hungary's ministry announced
+  the extension (TASS, C).
+- Review of the six other cards (Sonnet, `tools/briefs/review/delta-2026-W48.md`): SLB -> AUS back from ally to
+  reluctant_ally (the China pact is still in force until early 2027, no defence clause, no source calls it an alliance;
+  the 2017 history kept in the note, the new paradox rewritten at C); LBY -> UKR from partner ("our reading") to neutral
+  with the east-west split in the note (Tripoli hosts Ukrainian drone units per AP, the east protests the Benghazi strike);
+  SAU's Ras Tanura sentence turned into a paragraph on what changes for the strategy, the July 2026 reignition attributed
+  to Reuters via NBC; KWT's contractor paradox kept as the card's interpretation, "told the Senate" cut; HUN's TASS-only
+  basis stated in note, reading and watch; BGD's objective 2, constraint, paradox and reading moved from the 2026 to the
+  2029 date with the two sources.
+- Warnings report (Sonnet): CAF -> CMR row and stance from Cameroon's sources (C); IRN -> VEN and VEN -> IRN 2022 plan
+  retyped action/agreement; GUY -> SUR stance (Tigri claim, structural); ONTOLOGY mirror paragraphs aligned to the code;
+  HND -> NIC `rival` looks unsupported (a 2021 boundary treaty ratified in 2024): left in BACKLOG for the hand.
+- CI (Sonnet): `.github/workflows/dati.yml` builds the data on every push, fails if the committed `docs/data.json` or
+  `docs/actors` are stale (rebuilt with the date pinned by `tools/ci_build_pinned.py`), and runs `node --check` on the
+  JavaScript; `requirements.txt` added.
+- Stage 5: reciprocals written (the W47 neighbour stances, the CAF treaty row), build OK: 4525 stances, 10416 relations,
+  warnings 189 -> 144. 17 new card texts to Italian (Sonnet), then merge, build, push. Tokens for the week about 3.0M
+  (Haiku 1.6M, Sonnet 1.2M, coordination and translation). Total 52.2M.
 - 2026-11-26, warnings review (from `tools/briefs/warnings-2026-11-19.md`): ONTOLOGY text on the provisional mirror aligned
   to the code (`RECIP` in `tools/build.py`): the grade goes through a table (ally and reluctant ally -> partner, or ally
   only on the NATO/CSTO/EU floor; reluctant partner -> partner; claimed territory -> rival; own territory not mirrored),
