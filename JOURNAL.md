@@ -7,8 +7,30 @@ portal passes (20-22 and 23-26 Nov) writing the inbox item by item, triage by cl
 touched by the biggest events, translation, build, push. Each stage is appended when it closes.
 
 - Stage 1, datasets (memberships, recognitions, GDELT heat): running in the background.
-- Stage 2, portal pass: two Haiku (low effort) running, files `data/inbox/2026-W48-portal-nov20-22.yaml` and
-  `...-nov23-26.yaml`.
+- Stage 1 closed: 932 memberships, 579 recognition rows; GDELT heat 19-25 Nov: hot Myanmar (3.7 times its normal),
+  Libya, Solomon Islands, Malta, Nepal, Gambia; burning Marshall Islands, Myanmar, Libya, Finland, Vanuatu, Estonia.
+- Watch dates passed (two Haiku, low): Hungary's US waiver on Russian oil and gas did not lapse on 21 Nov, OFAC extended
+  MOL's authorisation to 19 Mar 2027 (TASS only, C; watch moved); Bangladesh's LDC graduation of 24 Nov was deferred by
+  the UN General Assembly to 24 Nov 2029 (Prothom Alo, Financial Express, late Oct; watch moved, constraint and EU note
+  dated).
+- Stage 2, portal pass: two Haiku (low effort), 12 + 12 rows in `data/inbox/2026-W48-portal-nov20-22.yaml` and
+  `...-nov23-26.yaml` (both read the wikitext with curl: WebFetch summarises and drops the urls). The week: Houthi
+  missiles on Riyadh (21 Nov) and the Ras Tanura refinery hit (25 Nov), coalition strikes on Hodeidah (20 Nov); a
+  Ukrainian naval drone sinks the Russian corvette Merkury in Benghazi (22 Nov, two Libyan officers dead); the Solomon
+  Islands sign a treaty making Australia their primary security partner and ending the 2022 China pact (25 Nov);
+  Indonesia-EU trade agreement signed (21 Nov); UK sanctions on five Myanmar generals and recognition of the Rohingya
+  genocide (23 Nov); Tajikistan starts leaving the ICC (23 Nov); Golden Dragon 2026 Cambodia-China (25 Nov);
+  DR Congo-Kenya restore relations (22 Nov); El Salvador-Haiti prisons agreement (20 Nov).
+- Spike rule (three micro Haiku, two searches per country): Malta domestic; Nepal: PM Balendra Shah's first bilateral
+  visit, New Delhi 22-23 Nov, USD 1.6bn flood package (confirmed by the coordinator with Al Jazeera, row written);
+  Marshall Islands domestic (election of 20 Nov); Vanuatu, Finland, Panama, Laos: nothing datable in the window found.
+- Source check (one Haiku): the Russian missile "near Nowy Lipowiec, 20 Nov" and the drone strike "in Kuwait killing two
+  Rheinmetall technicians, 26 Nov" could not be confirmed by any source (the documented events are a Kh-101 near
+  Tarnawa-Kolonia on 30 Jul 2026 and the Ali Al Salem strike of 15 Mar 2026): both rows marked NOT CONFIRMED and left
+  in the inbox.
+- Stage 3, triage: Davide "Tutte e 24" (the two unconfirmed only if confirmed) and deltas on the Solomon Islands, Saudi
+  Arabia and Libya. 22 portal rows plus the Nepal row applied; build OK, 10406 relations.
+- Stage 4, deltas: three Haiku (low) running on SLB, SAU, LBY.
 
 ## 2026-11-19 · W47, written step by step (tokens were short): Riyadh again, Estonia closes, Qatar-Turkey pact, Shenzhen pending
 
