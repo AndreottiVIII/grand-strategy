@@ -46,6 +46,18 @@ touched by the biggest events, translation, build, push. Each stage is appended 
   against the Natural Earth geometry (Cameroon-DR Congo), and a CI job that runs the build and `node --check` on every push.
   A review mandate for weekly deltas written (`tools/briefs/review-delta-mandate.md`, METHOD step 4): to run on the week's
   cards once the deltas close.
+- Solomon Islands (Haiku, with the NBC facts): objective 1, policing means, a new paradox, SLB -> AUS moved from
+  reluctant_ally to ally (trend warming, B; for Davide's ok and the review), SLB -> CHN partner cooling with Beijing's 24 Nov
+  line; no watch date (the China pact expires "early 2027", no day). Kuwait (Sonnet): the 28 Oct summons of Iran's
+  ambassador over the embassy's comment on three death sentences for spying (The National; a KWT -> IRN incident row, B),
+  the Skyguard radars kept by Italian contractors, the 17 Nov drone alert, a dated reading paragraph; no Italian act found
+  beyond Tajani's words (ANSA), so no ITA row.
+- Borders (Sonnet, no web): `tools/datasets/borders_check.py` compares Wikidata P47 with the Natural Earth 110m geometry
+  (shapely, 0.01 degree tolerance): 439 Wikidata pairs, 308 from geometry, 306 in common, 86 suspects (almost all maritime
+  or tiny borders), 2 missing (artefacts of the 110m resolution). Six false pairs now excluded in `FALSE_PAIRS` of
+  `borders.py`: Cameroon-DR Congo and Angola-Gabon (Congo-Brazzaville in between), Poland-Romania (Ukraine in between),
+  DR Congo-Sudan, Kenya-Sudan, Uganda-Sudan (pre-2011). Left to a human: Albania-Serbia (Kosovo), Afghanistan-India
+  (Kashmir), Djibouti-Somalia (Somaliland), the maritime pairs.
 
 ## 2026-11-19 · W47, written step by step (tokens were short): Riyadh again, Estonia closes, Qatar-Turkey pact, Shenzhen pending
 
