@@ -82,6 +82,10 @@ touched by the biggest events, translation, build, push. Each stage is appended 
 - Stage 5: reciprocals written (the W47 neighbour stances, the CAF treaty row), build OK: 4525 stances, 10416 relations,
   warnings 189 -> 144. 17 new card texts to Italian (Sonnet), then merge, build, push. Tokens for the week about 3.0M
   (Haiku 1.6M, Sonnet 1.2M, coordination and translation). Total 52.2M.
+- Closed and online (commit c6675cd4, then b072cf20). The new CI job failed on its first run: the build sorted `Path`
+  objects, and WindowsPath compares case-insensitively while PosixPath compares by code point, so Linux loaded `ZWE`
+  before `nsa-...` and the bundles of the lowercase ids (org-, nsa-, sub-) came out in another order. Fixed with a
+  name-lowercase sort key (`_byname` in `tools/build.py`); output unchanged on Windows, CI green at 19:50.
 - 2026-11-26, warnings review (from `tools/briefs/warnings-2026-11-19.md`): ONTOLOGY text on the provisional mirror aligned
   to the code (`RECIP` in `tools/build.py`): the grade goes through a table (ally and reluctant ally -> partner, or ally
   only on the NATO/CSTO/EU floor; reluctant partner -> partner; claimed territory -> rival; own territory not mirrored),
