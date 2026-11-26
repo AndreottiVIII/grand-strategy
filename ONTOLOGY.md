@@ -110,10 +110,11 @@ not recorded and the gap goes in JOURNAL.md. This is slower; it was chosen knowi
 
 **Provisional reciprocals as readings** (Davide, 2026-10-16, after the world run). Where a card grades X
 partner, neutral, ally or reluctant ally and X's card has written nothing back, the provisional
-reciprocal the build adds (same grade, confidence C, flagged) is the atlas's reading until a card
-contradicts it: the mirror of a partner is a partner. Only a hostile one-sided reading (rival or
-adversary) is answered by hand, because there the silence carries information; `tools/onesided.py`
-lists them and `tools/recip_briefs.py` writes the brief for the silent side.
+reciprocal the build adds (mapped grade as in the table below, confidence C, flagged) is the atlas's
+reading until a card contradicts it: the mirror of a partner is a partner. A hostile one-sided reading
+(rival or adversary) is mirrored too, but it is answered by hand all the same, because there the silence
+carries information; `tools/onesided.py` lists them and `tools/recip_briefs.py` writes the brief for the
+silent side.
 
 **But the grade follows the structural position, not the rhetoric.** A government
 calling a neighbour "a reliable partner" is a tier-1 source for the statement, not for
@@ -136,11 +137,27 @@ mean opposite things. `bond` records the standing tie, which changes over decade
 | `unknown` | not assessed; allowed only on dataset-derived stances | treaty allies generated from alliance memberships |
 
 **Reciprocal stances (Davide, 2026-10-12).** If A's hand-written stance grades B and B
-holds no stance toward A, the build adds a provisional B → A with the same grade
-(claimed territory becomes `rival` from the claimed side; own territory is not
-mirrored), A's sources, the same bond, one confidence grade lower, flagged
-`reciprocal`, and warns so that B's own side gets written in the reverse pass. A hand
-stance always replaces it.
+holds no stance toward A, the build adds a provisional B → A. The grade is not copied: it
+goes through a fixed mapping (`RECIP` in `tools/build.py`, structural since 2026-10-16):
+
+| A's grade toward B | B's provisional grade toward A |
+|---|---|
+| `ally` | `partner`, unless the dataset floor already makes B an `ally` of A (co-membership of NATO, CSTO or the EU), then `ally` |
+| `reluctant_ally` | `partner`, or `ally` on the same floor |
+| `partner` | `partner` |
+| `reluctant_partner` | `partner` (reluctance is felt by the side that wrote it) |
+| `neutral` | `neutral` |
+| `rival` | `rival` |
+| `adversary` | `adversary` |
+| `claimed_territory` | `rival` |
+| `own_territory` | not mirrored |
+
+The mirror carries A's sources, `since` and `last_verified`; the trend is `stable` and the bond
+`unknown` (neither is ever copied); the confidence is always `C` (not "one lower"); it is flagged
+`dataset: reciprocal`, and the build warns so that B's own side gets written in the reverse pass.
+A signed defence treaty that is not an alliance membership does not lift the mirror above `partner`:
+it takes a hand-written stance on B's side (the Cameroon-Central African Republic pact is the case).
+A hand stance always replaces it.
 
 **Dataset-derived stances.** The build generates `ally` stances between co-members of a
 defence alliance (NATO Art. 5, CSTO Art. 4, EU Art. 42(7)), confidence A, bond

@@ -58,6 +58,12 @@ touched by the biggest events, translation, build, push. Each stage is appended 
   `borders.py`: Cameroon-DR Congo and Angola-Gabon (Congo-Brazzaville in between), Poland-Romania (Ukraine in between),
   DR Congo-Sudan, Kenya-Sudan, Uganda-Sudan (pre-2011). Left to a human: Albania-Serbia (Kosovo), Afghanistan-India
   (Kashmir), Djibouti-Somalia (Somaliland), the maritime pairs.
+- 2026-11-26, warnings review (from `tools/briefs/warnings-2026-11-19.md`): ONTOLOGY text on the provisional mirror aligned
+  to the code (`RECIP` in `tools/build.py`): the grade goes through a table (ally and reluctant ally -> partner, or ally
+  only on the NATO/CSTO/EU floor; reluctant partner -> partner; claimed territory -> rival; own territory not mirrored),
+  confidence always C, bond unknown, trend stable; the old text said "same grade, same bond, one confidence grade lower".
+  Also: CAF -> CMR written by hand (ally, defence pact of 4 Sep 2025); GUY -> SUR written by hand (rival, Tigri claim);
+  the 2022 Iran-Venezuela cooperation plan retyped from alignment/treaty to action/agreement in IRN and VEN rows.
 
 ## 2026-11-19 · W47, written step by step (tokens were short): Riyadh again, Estonia closes, Qatar-Turkey pact, Shenzhen pending
 
