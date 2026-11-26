@@ -1062,3 +1062,38 @@ relations:
     publisher: AP
     date: '2026-11-06'
     tier: 3
+- to: nsa-houthis
+  layer: action
+  type: incident
+  summary: The Saudi-led coalition struck Hodeidah (targeting weapons smuggling) and targets in the Sanaa, Saada and Taiz governorates on 20 November; both sides exchanged threats to bomb key ports.
+  since: 2026-11-20
+  until: null
+  last_verified: '2026-11-26'
+  confidence: B
+  sources:
+  - url: https://apnews.com/article/saudi-yemen-war-iran-iraq-november-20-2026-16c39c487a23b53b73c5eabb7f0fd57a
+    title: Saudi-led coalition airstrikes in Yemen, 20 November 2026
+    publisher: AP
+    date: '2026-11-20'
+    tier: 3
+  - url: https://www.aljazeera.com/news/2026/11/20/saudi-coalition-and-houthis-exchange-threats-to-bomb-key-ports
+    title: Saudi coalition and Houthis exchange threats to bomb key ports
+    publisher: Al Jazeera
+    date: '2026-11-20'
+    tier: 3
+- to: JPN
+  layer: dependency
+  type: energy_export
+  summary: Saudi Arabia agreed to triple the crude oil stored in Japan to 24 million barrels, under Japan's joint stockpiling system with Saudi Arabia, Kuwait and the UAE.
+  since: 2026-11-21
+  until: null
+  last_verified: '2026-11-26'
+  confidence: C
+  value: 24000000
+  unit: barrels
+  sources:
+  - url: https://japantoday.com/category/business/saudi-arabia-agrees-to-triple-crude-stored-in-japan-amid-mideast-tensions
+    title: Saudi Arabia agrees to triple crude stored in Japan amid Mideast tensions
+    publisher: Japan Today
+    date: '2026-11-21'
+    tier: 4

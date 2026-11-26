@@ -1334,3 +1334,50 @@ relations:
     publisher: AA
     date: '2026-11-15'
     tier: 4
+- to: PSE
+  layer: action
+  type: incident
+  summary: An Israeli drone strike killed three Palestinians in Gaza City, hitting a vehicle carrying food aid; another Palestinian was shot dead in Jabalia the same day.
+  since: 2026-11-21
+  until: null
+  last_verified: '2026-11-26'
+  confidence: B
+  sources:
+  - url: https://www.reuters.com/world/middle-east/israeli-strike-kills-three-vehicle-distributing-aid-gaza-witnesses-say-2026-11-21/
+    title: Israeli strike kills three in vehicle distributing aid in Gaza, witnesses say
+    publisher: Reuters
+    date: '2026-11-21'
+    tier: 3
+  - url: https://www.france24.com/en/live-news/20261121-gaza-civil-defence-says-israeli-fire-kills-four
+    title: Gaza civil defence says Israeli fire kills four
+    publisher: AFP via France 24
+    date: '2026-11-21'
+    tier: 3
+- to: PSE
+  layer: action
+  type: incident
+  summary: An Israeli airstrike in Gaza killed a UNRWA employee and injured three other people, according to the portal entry.
+  since: 2026-11-23
+  until: null
+  last_verified: '2026-11-26'
+  confidence: C
+  sources:
+  - url: https://www.latintimes.com/unrwa-worker-killed-israeli-strike-gaza-water-well-601786
+    title: UNRWA worker killed in Israeli strike in Gaza
+    publisher: The Latin Times
+    date: '2026-11-23'
+    tier: 4
+- to: nsa-hamas
+  layer: action
+  type: incident
+  summary: Israel killed Naeem Abu Nahel, a senior Hamas internal security official, in an airstrike in Gaza.
+  since: 2026-11-24
+  until: null
+  last_verified: '2026-11-26'
+  confidence: B
+  sources:
+  - url: https://www.washingtonpost.com/world/2026/11/24/israel-kills-hamas-internal-security-chief-gaza/
+    title: Israel kills Hamas internal security chief in Gaza
+    publisher: The Washington Post
+    date: '2026-11-24'
+    tier: 3
