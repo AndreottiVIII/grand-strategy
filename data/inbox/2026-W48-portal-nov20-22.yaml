@@ -1,0 +1,193 @@
+week: 2026-W48
+group: portal-nov20-22
+items:
+- from: UKR
+  to: RUS
+  layer: action
+  type: incident
+  since: 2026-11-22
+  summary: Ten people were injured when a naval drone hit the Russian corvette Merkury at the port of Benghazi, Libya; the ship later capsized and sank. The Russian-flagged cargo ship M/V Angara was reportedly hit by naval drones off Benghazi too. The attribution to Ukraine comes from the portal's reports, not from an official statement.
+  confidence: B
+  sources:
+  - url: https://www.reuters.com/world/middle-east/libyas-eastern-government-suspects-drone-attack-caused-explosion-russian-ship-2026-11-22/
+    title: Libya's eastern government suspects drone attack caused explosion on Russian ship
+    publisher: Reuters
+    date: '2026-11-22'
+    tier: 3
+  - url: https://www.npr.org/2026/11/23/g-s1-155017/ukraine-attack-russian-warship-libya
+    title: Ukraine attack Russian warship Libya
+    publisher: NPR
+    date: '2026-11-23'
+    tier: 3
+  why: Russian naval presence in Libya is hit by Ukraine; the war reaches a third state's port.
+- from: nsa-houthis
+  to: SAU
+  layer: action
+  type: incident
+  since: 2026-11-21
+  summary: Saudi forces intercepted three Houthi ballistic missiles fired at Riyadh on 21 November.
+  confidence: B
+  sources:
+  - url: https://www.aljazeera.com/news/2026/11/21/saudi-led-coalition-intercepts-three-houthi-missiles-headed-for-riyadh
+    title: Saudi-led coalition intercepts three Houthi missiles headed for Riyadh
+    publisher: Al Jazeera
+    date: '2026-11-21'
+    tier: 3
+  why: Direct Houthi fire on the Saudi capital; the Saudi-Houthi front reopens.
+- from: SAU
+  to: nsa-houthis
+  layer: action
+  type: incident
+  since: 2026-11-20
+  summary: The Saudi-led coalition struck Hodeidah (targeting weapons smuggling) and targets in the Sanaa, Saada and Taiz governorates on 20 November; both sides exchanged threats to bomb key ports.
+  confidence: B
+  sources:
+  - url: https://apnews.com/article/saudi-yemen-war-iran-iraq-november-20-2026-16c39c487a23b53b73c5eabb7f0fd57a
+    title: Saudi-led coalition airstrikes in Yemen, 20 November 2026
+    publisher: AP
+    date: '2026-11-20'
+    tier: 3
+  - url: https://www.aljazeera.com/news/2026/11/20/saudi-coalition-and-houthis-exchange-threats-to-bomb-key-ports
+    title: Saudi coalition and Houthis exchange threats to bomb key ports
+    publisher: Al Jazeera
+    date: '2026-11-20'
+    tier: 3
+  why: Coalition air campaign against the Houthis, paired with the missile fire on Riyadh.
+- from: RUS
+  to: POL
+  layer: action
+  type: incident
+  since: 2026-11-20
+  summary: A Russian Kh-101 cruise missile reportedly struck a field near Nowy Lipowiec in Lublin Voivodeship, Poland, about 60 miles from a Coalition of the Willing exercise; air raid alerts followed in Lublin and Podkarpackie.
+  confidence: C
+  sources:
+  - url: https://www.aol.co.uk/articles/suspected-russian-projectile-lands-poland-095529000.html
+    title: Suspected Russian projectile lands in Poland
+    publisher: AOL
+    date: '2026-11-20'
+    tier: 4
+  why: A Russian strike lands on NATO territory; the missile type is the portal's claim, to check.
+- from: IDN
+  to: org-eu
+  layer: action
+  type: agreement
+  since: 2026-11-21
+  summary: Indonesia and the European Union signed trade and investment agreements that will lift 98.5% of tariffs on EU goods.
+  confidence: B
+  sources:
+  - url: https://www.euronews.com/2026/11/21/european-union-and-indonesia-sign-free-trade-deal-after-decade-of-talks
+    title: EU and Indonesia sign free trade deal after decade of talks
+    publisher: Euronews
+    date: '2026-11-21'
+    tier: 3
+  why: Signed economic alignment between Jakarta and Brussels after a decade of talks.
+- from: ISR
+  to: PSE
+  layer: action
+  type: incident
+  since: 2026-11-21
+  summary: An Israeli drone strike killed three Palestinians in Gaza City, hitting a vehicle carrying food aid; another Palestinian was shot dead in Jabalia the same day.
+  confidence: B
+  sources:
+  - url: https://www.reuters.com/world/middle-east/israeli-strike-kills-three-vehicle-distributing-aid-gaza-witnesses-say-2026-11-21/
+    title: Israeli strike kills three in vehicle distributing aid in Gaza, witnesses say
+    publisher: Reuters
+    date: '2026-11-21'
+    tier: 3
+  - url: https://www.france24.com/en/live-news/20261121-gaza-civil-defence-says-israeli-fire-kills-four
+    title: Gaza civil defence says Israeli fire kills four
+    publisher: AFP via France 24
+    date: '2026-11-21'
+    tier: 3
+  why: Lethal strike on aid distribution in Gaza, a steady incident line for the Israel-Palestine card.
+- from: SAU
+  to: JPN
+  layer: dependency
+  type: energy_export
+  since: 2026-11-21
+  value: 24000000
+  unit: barrels
+  summary: Saudi Arabia agreed to triple the crude oil stored in Japan to 24 million barrels, under Japan's joint stockpiling system with Saudi Arabia, Kuwait and the UAE.
+  confidence: C
+  sources:
+  - url: https://japantoday.com/category/business/saudi-arabia-agrees-to-triple-crude-stored-in-japan-amid-mideast-tensions
+    title: Saudi Arabia agrees to triple crude stored in Japan amid Mideast tensions
+    publisher: Japan Today
+    date: '2026-11-21'
+    tier: 4
+  why: A concrete oil stockpile number for the Saudi-Japan energy dependency.
+- from: SLV
+  to: HTI
+  layer: action
+  type: agreement
+  since: 2026-11-20
+  summary: El Salvador and Haiti agreed to build three new prisons to hold Haitian gang members, under the Salvadoran military intervention in Haiti.
+  confidence: B
+  sources:
+  - url: https://apnews.com/article/el-salvador-haiti-troops-killed-injured-bukele-c3192c1276fd235b727666a05062db00
+    title: 'Salvadoran troops in Haiti: deaths, injuries and prisons agreement'
+    publisher: AP
+    date: '2026-11-20'
+    tier: 3
+  why: A signed Salvador-Haiti security arrangement that extends the Salvadoran deployment.
+- from: COD
+  to: KEN
+  layer: action
+  type: agreement
+  since: 2026-11-22
+  summary: The DR Congo and Kenya agreed to restore full diplomatic relations after a summit in Oyo, Republic of the Congo, mediated by Togo.
+  confidence: B
+  sources:
+  - url: https://www.bbc.com/news/articles/cmvg2qnn95vro
+    title: DR Congo and Kenya agree to restore full diplomatic relations
+    publisher: BBC News
+    date: '2026-11-22'
+    tier: 3
+  why: Diplomatic normalisation between Kinshasa and Nairobi after a rupture.
+- from: MEX
+  to: nsa-cartels
+  layer: action
+  type: incident
+  since: 2026-11-20
+  summary: Mexican special forces arrested Fausto Isidro Meza Flores, leader of Los Mazatlecos and on the FBI's ten most wanted list, in Guasave, Sinaloa, triggering armed clashes. By 21 November the portal reports four soldiers and 16 gunmen killed in the Guasave shootout.
+  confidence: B
+  sources:
+  - url: https://www.france24.com/en/live-news/20261121-mexico-captures-drug-kingpin-on-fbi-s-most-wanted-list
+    title: Mexico captures drug kingpin on FBI's most wanted list
+    publisher: AFP via France 24
+    date: '2026-11-21'
+    tier: 3
+  - url: https://www.meganoticias.mx/cdmx/noticia/suman-20-muertos-por-enfrentamientos-en-guasave/791118
+    title: Suman 20 muertos por enfrentamientos en Guasave
+    publisher: Meganoticias
+    date: '2026-11-21'
+    tier: 4
+  why: Mexican state operation against a cartel with US-listed leadership, with a high death toll.
+- from: COL
+  to: nsa-farc-dissidents
+  layer: action
+  type: incident
+  since: 2026-11-21
+  summary: A bombing on a FARC dissident camp in a rural area of Mapiripán, Meta Department, killed five guerrilla fighters.
+  confidence: C
+  sources:
+  - url: https://cwmas.com.co/nacion/2026/11/21/operacion-ninfa-mapiripan-meta/
+    title: Operación Ninfa en Mapiripán, Meta
+    publisher: CW+ noticias
+    date: '2026-11-21'
+    tier: 4
+  why: Colombian strike on dissidents; source is a regional outlet, to confirm.
+- from: YEM
+  to: nsa-houthis
+  layer: action
+  type: incident
+  since: 2026-11-20
+  summary: Yemeni government forces claim operations in Al-Jawf, Marib and Taiz that killed or wounded 193 Houthi fighters. The figure is the government's own claim.
+  confidence: C
+  sources:
+  - url: https://www.arabnews.com/middle-east/yemeni-army-reports-854-operations-against-houthi-forces-claims-193-killed-or-wounded-3013178
+    title: Yemeni army reports 854 operations against Houthi forces, claims 193 killed or wounded
+    publisher: Arab News
+    date: '2026-11-20'
+    tier: 4
+  why: Ground front in Yemen; the casualty figure is one-sided and needs checking.
