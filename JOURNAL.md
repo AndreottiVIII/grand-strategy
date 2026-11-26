@@ -1,5 +1,15 @@
 # Journal
 
+## 2026-11-26 · W48, written step by step: window 20-26 November
+
+Davide: "update settimale che ci mangiamo un po' di token". Same shape as W47: datasets and GDELT first, two Haiku
+portal passes (20-22 and 23-26 Nov) writing the inbox item by item, triage by click, rows applied, deltas on the cards
+touched by the biggest events, translation, build, push. Each stage is appended when it closes.
+
+- Stage 1, datasets (memberships, recognitions, GDELT heat): running in the background.
+- Stage 2, portal pass: two Haiku (low effort) running, files `data/inbox/2026-W48-portal-nov20-22.yaml` and
+  `...-nov23-26.yaml`.
+
 ## 2026-11-19 · W47, written step by step (tokens were short): Riyadh again, Estonia closes, Qatar-Turkey pact, Shenzhen pending
 
 Davide: "update settimanale MA stiamo finendo i token ... fatto in un modo che scrive tutto quello che trova man mano".
