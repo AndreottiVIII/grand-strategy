@@ -12,6 +12,12 @@ from pathlib import Path
 
 import yaml
 
+
+def _byname(p):
+    """file order independent of the platform: WindowsPath sorts case-insensitively, PosixPath by code point,
+    so plain sorted(glob) loads 'nsa-...' before 'ZWE' on Windows and after it on Linux (CI caught it, 2026-11-26)"""
+    return p.name.lower()
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 OUT = ROOT / "docs" / "data.json"
@@ -129,7 +135,7 @@ def running_actors():
 def load_dir(sub):
     out = {}
     skip = running_actors()
-    for p in sorted((DATA / sub).glob("*.yaml")):
+    for p in sorted((DATA / sub).glob("*.yaml"), key=_byname):
         if p.stem in skip and sub in ("stances", "relations"):
             print(f"SKIP  {sub}/{p.name} (agent running)", file=sys.stderr)
             continue
@@ -152,7 +158,7 @@ def load_unga():
     (data/datasets/unga/<year>.json, see tools/datasets/README.md). Returns the vote
     records with a per-country dict, plus the landmark list."""
     records = []
-    for p in sorted(UNGA.glob("*.json")) if UNGA.exists() else []:
+    for p in sorted(UNGA.glob("*.json"), key=_byname) if UNGA.exists() else []:
         with p.open(encoding="utf-8") as f:
             y = json.load(f)
         for r in y["records"]:
@@ -356,7 +362,7 @@ def main():
              "actors": {a: r for a, r in heat_ds["actors"].items() if a in actors}} if heat_ds else None)
     if news:   # the weeks kept so far (one compact file per week, written by gdelt.py): the curve builds by itself
         hist = []
-        for hp in sorted((DATA / "datasets" / "gdelt").glob("heat-*.json")):
+        for hp in sorted((DATA / "datasets" / "gdelt").glob("heat-*.json"), key=_byname):
             hd = json.loads(hp.read_text(encoding="utf-8"))
             hist.append({"from": hd["from"], "to": hd["to"], "actors": {a: v for a, v in hd["actors"].items() if a in actors}})
         news["history"] = hist
@@ -708,7 +714,7 @@ def main():
     SNAP.mkdir(exist_ok=True)
     snap_now = {f"{a}>{x}": [st["grade"], st.get("trend") or "stable"] for (a, x), st in handst.items()}
     # a second build on the same day must not compare today with today: the day's own snapshot is overwritten, never a baseline
-    previous = sorted(p for p in SNAP.glob("*.json") if p.stem < today.isoformat())
+    previous = sorted((p for p in SNAP.glob("*.json") if p.stem < today.isoformat()), key=_byname)
     changes = {"since": None, "grades": [], "trends": []}
     if previous:
         prev_path = previous[-1]
@@ -918,7 +924,7 @@ def main():
         "derived": {"seams": len(seams), "hedges": len(hedges), "buffers": len(buffers), "clients": len(clients), "tepid": len(tepid), "faults": len(faults), "gatherings": len(gatherings),
                     "flanks": len(flanks), "flanks_open": sum(r["open"] for r in flank_index), "levers": len(levers), "siege": len(siege), "theatres": len(theatres),
                     "currents": len(currents), "convergences": sum(len(v) for v in convergences.values()), "derived_allies": derived},
-        "snapshots": [p.stem for p in sorted(SNAP.glob("*.json"))],
+        "snapshots": [p.stem for p in sorted(SNAP.glob("*.json"), key=_byname)],
         "site": site_meta,
         "world": weight_ds.get("world", {}),
     }
@@ -973,7 +979,7 @@ def main():
     # translations (2026-10-22): one JSON per language, loaded by the site only when that language is chosen
     I18N = DATA / "i18n"
     (ROOT / "docs" / "i18n").mkdir(exist_ok=True)
-    for ldir in sorted(p for p in I18N.iterdir() if p.is_dir()):
+    for ldir in sorted((p for p in I18N.iterdir() if p.is_dir()), key=_byname):
         tx = json.loads((ldir / "texts.json").read_text(encoding="utf-8")) if (ldir / "texts.json").exists() else {}
         nm = json.loads((ldir / "names.json").read_text(encoding="utf-8")) if (ldir / "names.json").exists() else {}
         (ROOT / "docs" / "i18n" / f"{ldir.name}.json").write_text(json.dumps({"lang": ldir.name, "t": tx, "names": nm}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
