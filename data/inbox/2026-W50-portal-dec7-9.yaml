@@ -1,0 +1,73 @@
+week: 2026-W50
+group: portal-dec7-9
+items:
+- from: nsa-houthis
+  to: SAU
+  layer: action
+  type: incident
+  since: 2026-12-06
+  summary: The Houthis strike the Al Faisaliah Tower in Riyadh with a drone on 6 December 2026, as reported on the 7 December portal page (AFP via France 24). The Houthis are the attacker; the damage and casualties are not given on the portal.
+  confidence: B
+  sources:
+  - url: https://www.france24.com/en/live-news/20261207-yemen-s-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit
+    title: Yemen's Houthis say Saudi strikes kill 9 after Riyadh skyscraper hit
+    publisher: AFP via France 24
+    date: '2026-12-07'
+    tier: 3
+  why: Opening of a new Houthi-Saudi exchange of strikes on Saudi soil.
+- from: SAU
+  to: nsa-houthis
+  layer: action
+  type: incident
+  since: 2026-12-07
+  summary: Saudi airstrikes across Dhale, Ibb, Sanaa and Taiz kill nine people, according to the Houthis, in retaliation for the drone strike on the Al Faisaliah Tower in Riyadh. The figure is a Houthi claim, not independently confirmed.
+  confidence: C
+  sources:
+  - url: https://www.france24.com/en/live-news/20261207-yemen-s-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit
+    title: Yemen's Houthis say Saudi strikes kill 9 after Riyadh skyscraper hit
+    publisher: AFP via France 24
+    date: '2026-12-07'
+    tier: 3
+  why: Saudi retaliation in Yemen; the casualty figure comes from the Houthis themselves.
+- from: nsa-houthis
+  to: SAU
+  layer: action
+  type: incident
+  since: 2026-12-08
+  summary: A Houthi missile hits the Kingdom Centre skyscraper in Riyadh, damaging it and injuring 13 people, after the Houthis had threatened an attack on the tower (Reuters, 8 December 2026; the portal lists it on 9 December).
+  confidence: B
+  sources:
+  - url: https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/
+    title: Missile hits central Riyadh after Houthis threaten attack on tower
+    publisher: Reuters
+    date: '2026-12-08'
+    tier: 3
+  why: Second Houthi strike on a Riyadh tower in three days, after the Al Faisaliah Tower drone strike.
+- from: PAK
+  to: AFG
+  layer: action
+  type: incident
+  since: 2026-12-07
+  summary: Pakistani airstrikes hit a security outpost in Nimruz Province, Afghanistan, killing at least three security personnel and injuring four others (Reuters, 8 December 2026).
+  confidence: B
+  sources:
+  - url: https://www.reuters.com/world/asia-pacific/pakistani-airstrikes-kill-least-3-security-personnel-afganistans-nimroz-province-2026-12-08/
+    title: Pakistani airstrikes kill at least 3 security personnel in Afghanistan's Nimroz province
+    publisher: Reuters
+    date: '2026-12-08'
+    tier: 3
+  why: Active Afghanistan-Pakistan war; a new strike across the border.
+- from: IND
+  to: BGD
+  layer: action
+  type: incident
+  since: 2026-12-07
+  summary: Nine suspected Indian unmanned aerial vehicles (drones) violate Bangladeshi airspace and retreat after countermeasures by the Bangladesh Air Force. The drones are only suspected to be Indian; the portal cites The Daily Star.
+  confidence: B
+  sources:
+  - url: https://www.thedailystar.net/news/crime-justice/news/nine-indian-drones-violate-bangladesh-airspace-4355386
+    title: Nine Indian drones violate Bangladesh airspace
+    publisher: The Daily Star
+    date: '2026-12-07'
+    tier: 3
+  why: Airspace incident between the two neighbours; the attribution to India is a suspicion, not a confirmed fact.

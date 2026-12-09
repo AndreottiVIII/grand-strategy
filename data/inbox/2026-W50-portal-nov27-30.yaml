@@ -1,0 +1,129 @@
+week: 2026-W50
+group: portal-nov27-30
+items:
+- from: nsa-houthis
+  to: SAU
+  layer: action
+  type: incident
+  since: 2026-11-29
+  summary: Pakistan announces that the Houthis keep attacking Saudi Arabia, and Pakistan sends 100 troops from its Lahore Corps to Saudi Arabia under existing defence agreements. The Houthi attacks on Saudi territory are reported on 29 November.
+  confidence: B
+  sources:
+  - url: https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis
+    title: Pakistan sends troops to Saudi Arabia to boost defences against Houthis
+    publisher: Al Jazeera
+    date: '2026-11-29'
+    tier: 3
+  why: Houthi pressure on Saudi Arabia is the live front of the Yemeni war and the basis of the Pakistan-Saudi defence link.
+- from: PAK
+  to: SAU
+  layer: alignment
+  type: security_guarantee
+  since: 2026-11-29
+  summary: Pakistan deploys 100 Pakistan Army troops from the Lahore Corps to Saudi Arabia under the existing Mecca Defence Alliance agreements, to strengthen Saudi defences against Houthi attacks.
+  confidence: B
+  sources:
+  - url: https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis
+    title: Pakistan sends troops to Saudi Arabia to boost defences against Houthis
+    publisher: Al Jazeera
+    date: '2026-11-29'
+    tier: 3
+  why: A concrete deployment under an existing alliance, the strongest sign yet of Pakistan's security role in the Gulf.
+- from: nsa-houthis
+  to: YEM
+  layer: action
+  type: incident
+  since: 2026-11-30
+  summary: A Houthi missile attack on a Yemeni military unit in Asir, Saudi Arabia, kills 60 soldiers and injures more than 150. The strike is reported on 30 November by AFP.
+  confidence: B
+  sources:
+  - url: https://www.france24.com/en/live-news/20261201-houthi-strike-kills-60-yemeni-soldiers-across-saudi-border-yemeni-military-sources-to-afp
+    title: Houthi strike kills 60 Yemeni soldiers across Saudi border
+    publisher: AFP via France 24
+    date: '2026-11-30'
+    tier: 3
+  why: One of the deadliest single Houthi strikes on Yemeni government forces, relevant to the Houthi and Yemen cards.
+- from: ISR
+  to: PSE
+  layer: action
+  type: incident
+  since: 2026-11-30
+  summary: Israeli shelling kills a woman and her three-year-old daughter in Khan Yunis, and a separate Israeli drone strike kills a 14-year-old in Deir al-Balah, according to Gaza civil defence on 30 November.
+  confidence: B
+  sources:
+  - url: https://www.france24.com/en/live-news/20261130-gaza-authorities-say-israeli-strikes-kill-three-including-girl
+    title: Gaza authorities say Israeli strikes kill three including girl
+    publisher: AFP via France 24
+    date: '2026-11-30'
+    tier: 3
+  why: Continuing lethal strikes in Gaza, to be tracked in the Israel and Palestine cards.
+- from: ISR
+  to: PSE
+  layer: action
+  type: incident
+  since: 2026-11-28
+  summary: An Israeli drone strike kills two security guards at a clinic in Gaza City. Israel says they were Hamas members, while Medecins Sans Frontieres says they were its employees.
+  confidence: B
+  sources:
+  - url: https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike
+    title: Medecins Sans Frontieres staff killed in Gaza by Israeli strike
+    publisher: The Guardian
+    date: '2026-11-28'
+    tier: 3
+  why: Strike on a humanitarian clinic, with the identity of the dead disputed, relevant to the Israel card.
+- from: ARG
+  to: GBR
+  layer: objective
+  type: territorial_claim
+  since: 2026-11-28
+  summary: The International Tribunal for the Law of the Sea rejects Argentina's request to suspend the British-Israeli Sea Lion oil project near the disputed Falkland Islands, citing jurisdictional limits on sovereignty. Argentina keeps its claim to the islands.
+  confidence: B
+  sources:
+  - url: https://www.afp.com/en/un-backed-court-rejects-argentine-bid-halt-falklands-oil-project
+    title: UN-backed court rejects Argentine bid to halt Falklands oil project
+    publisher: AFP
+    date: '2026-11-28'
+    tier: 3
+  why: Shows Argentina's Falklands claim pressed through courts, not force, and a ruling that stays on sovereignty's side of the line.
+- from: UGA
+  to: COD
+  layer: action
+  type: incident
+  since: 2026-11-27
+  summary: After Uganda's army chief Muhoozi Kainerugaba threatens to seize Walikale, Uganda announces a withdrawal of its troops from Lubero in North Kivu, Democratic Republic of the Congo, following a diplomatic dispute.
+  confidence: B
+  sources:
+  - url: https://www.france24.com/en/africa/20261127-uganda-withdraw-troops-dr-congo-town-after-army-chief-threat-row
+    title: Uganda to withdraw troops from DR Congo town after army chief threat row
+    publisher: France 24
+    date: '2026-11-27'
+    tier: 3
+  why: A threat of seizure by a senior military figure, followed by a retreat, is a clear sign of Uganda's regional intent in eastern DRC.
+- from: nsa-rsf
+  to: SDN
+  layer: action
+  type: incident
+  since: 2026-11-27
+  summary: The Rapid Support Forces and the SPLM-North claim control of the Khor Maganza area in Ad-Damazin, Blue Nile State, and the army says it recaptured the area two days later.
+  confidence: C
+  sources:
+  - url: https://sudantribune.com/article/321717
+    title: Sudanese army says it recaptured Khor Maganza in Ad-Damazin
+    publisher: Sudan Tribune
+    date: '2026-11-27'
+    tier: 4
+  why: Front movement in Blue Nile, one of the active fronts of the Sudanese civil war.
+- from: nsa-rsf
+  to: SDN
+  layer: action
+  type: incident
+  since: 2026-11-30
+  summary: The Rapid Support Forces say they seized control of a town in Blue Nile state, while the Sudanese army says it destroyed a FB-10 air defence system in the same region.
+  confidence: C
+  sources:
+  - url: https://sudantribune.com/article/321812
+    title: Sudan army destroys FB-10 air defence in Blue Nile, RSF claims town
+    publisher: Sudan Tribune
+    date: '2026-11-30'
+    tier: 4
+  why: Second Blue Nile incident in four days, the trend that matters for the Sudan card.
