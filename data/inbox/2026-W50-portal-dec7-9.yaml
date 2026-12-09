@@ -6,7 +6,8 @@ items:
   layer: action
   type: incident
   since: 2026-12-06
-  summary: The Houthis strike the Al Faisaliah Tower in Riyadh with a drone on 6 December 2026, as reported on the 7 December portal page (AFP via France 24). The Houthis are the attacker; the damage and casualties are not given on the portal.
+  summary: The Houthis strike the Al Faisaliah Tower in Riyadh with a drone on 6 December 2026, as reported on the 7 December portal page (AFP via France 24). The Houthis are the attacker; the damage and
+    casualties are not given on the portal.
   confidence: B
   sources:
   - url: https://www.france24.com/en/live-news/20261207-yemen-s-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit
@@ -20,7 +21,8 @@ items:
   layer: action
   type: incident
   since: 2026-12-07
-  summary: Saudi airstrikes across Dhale, Ibb, Sanaa and Taiz kill nine people, according to the Houthis, in retaliation for the drone strike on the Al Faisaliah Tower in Riyadh. The figure is a Houthi claim, not independently confirmed.
+  summary: Saudi airstrikes across Dhale, Ibb, Sanaa and Taiz kill nine people, according to the Houthis, in retaliation for the drone strike on the Al Faisaliah Tower in Riyadh. The figure is a Houthi
+    claim, not independently confirmed.
   confidence: C
   sources:
   - url: https://www.france24.com/en/live-news/20261207-yemen-s-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit
@@ -34,7 +36,8 @@ items:
   layer: action
   type: incident
   since: 2026-12-08
-  summary: A Houthi missile hits the Kingdom Centre skyscraper in Riyadh, damaging it and injuring 13 people, after the Houthis had threatened an attack on the tower (Reuters, 8 December 2026; the portal lists it on 9 December).
+  summary: A Houthi missile hits the Kingdom Centre skyscraper in Riyadh, damaging it and injuring 13 people, after the Houthis had threatened an attack on the tower (Reuters, 8 December 2026; the portal
+    lists it on 9 December).
   confidence: B
   sources:
   - url: https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/
@@ -57,17 +60,24 @@ items:
     date: '2026-12-08'
     tier: 3
   why: Active Afghanistan-Pakistan war; a new strike across the border.
-- from: IND
-  to: BGD
+- from: BGD
+  to: IND
   layer: action
   type: incident
-  since: 2026-12-07
-  summary: Nine suspected Indian unmanned aerial vehicles (drones) violate Bangladeshi airspace and retreat after countermeasures by the Bangladesh Air Force. The drones are only suspected to be Indian; the portal cites The Daily Star.
-  confidence: B
+  since: '2026-12-08'
+  summary: Bangladesh's armed forces said nine unmanned aircraft they assessed as Indian entered Bangladeshi airspace along the western and north-western borders on 7 Dec 2026, without publishing evidence;
+    India's foreign ministry denied any UAV operation by its air force or army and suggested migratory birds; on 8 Dec Dhaka summoned India's charge d'affaires and sought an explanation. Attribution contested,
+    hence C.
+  confidence: C
   sources:
-  - url: https://www.thedailystar.net/news/crime-justice/news/nine-indian-drones-violate-bangladesh-airspace-4355386
-    title: Nine Indian drones violate Bangladesh airspace
+  - url: https://www.thedailystar.net/news/bangladesh/diplomacy/news/india-denies-operating-drones-along-bangladesh-border-points-migratory-birds-4355936
+    title: India denies operating drones along Bangladesh border, points to migratory birds
     publisher: The Daily Star
-    date: '2026-12-07'
+    date: '2026-12-08'
     tier: 3
-  why: Airspace incident between the two neighbours; the attribution to India is a suspicion, not a confirmed fact.
+  - url: https://www.indiatvnews.com/news/india/india-rejects-bangladesh-airspace-violation-claims-says-migratory-birds-mistaken-for-drones-latest-updates-2026-12-08-1061382
+    title: India rejects Bangladesh's airspace violation claims, says 'migratory birds' mistaken for drones
+    publisher: India TV News
+    date: '2026-12-08'
+    tier: 4
+  why: 'First formal Bangladeshi protest to India over airspace since the 2026 election: the Dhaka-Delhi chill becomes an act.'

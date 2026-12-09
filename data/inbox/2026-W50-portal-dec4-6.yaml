@@ -6,7 +6,8 @@ items:
   layer: action
   type: incident
   since: 2026-12-06
-  summary: An Israeli airstrike on a building in Gaza City killed six Palestinians, including Nafez Sabih, commander of the Al-Qassam Brigades, and two children; nine more were injured. Sabih is the fifth Al-Qassam commander assassinated since the start of the war.
+  summary: An Israeli airstrike on a building in Gaza City killed six Palestinians, including Nafez Sabih, commander of the Al-Qassam Brigades, and two children; nine more were injured. Sabih is the fifth
+    Al-Qassam commander assassinated since the start of the war.
   confidence: B
   sources:
   - url: https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone
@@ -20,13 +21,24 @@ items:
   layer: action
   type: incident
   since: 2026-12-04
-  summary: A US Air Force F-16 crashed near the Strait of Hormuz during the 2026 Iran war; the pilot was rescued by a drone boat. The portal line says only that it crashed; the cited CBS headline describes it as downed by Iran, which the portal does not confirm.
-  confidence: B
+  summary: 'NOT CONFIRMED AS AN IRANIAN ACT: a US F-16 came down near the Strait of Hormuz on 4 Dec 2026 (pilot rescued off Oman); the Pentagon first suspected an Iranian missile, but on 6 Dec CENTCOM''s
+    preliminary assessment attributed it to friendly fire by another US aircraft, after IRGC drone and missile threats in the area; Iran''s Mehr agency had claimed and retracted a shoot-down. Not applied.'
+  confidence: C
   sources:
   - url: https://www.bbc.com/news/articles/ck868y92xjy6o
     title: F-16 crash near Strait of Hormuz, pilot rescued (BBC News)
     publisher: BBC News
     date: '2026-12-04'
+    tier: 3
+  - url: https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how
+    title: 'US F-16 aircraft downed near Hormuz: What happened and how?'
+    publisher: Al Jazeera
+    date: '2026-12-05'
+    tier: 3
+  - url: https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/
+    title: Downing of U.S. F-16 fighter jet near Strait of Hormuz under investigation as possible friendly fire incident
+    publisher: CBS News
+    date: '2026-12-06'
     tier: 3
   why: Aerial loss in the Iran war at the Strait of Hormuz; check the shootdown claim before using it on the Iran card.
 - from: ISR
@@ -48,7 +60,8 @@ items:
   layer: action
   type: incident
   since: 2026-12-06
-  summary: An Ilyushin Il-76 cargo plane reportedly belonging to the Rapid Support Forces was destroyed after landing at Nyala Airport. Sudan says it destroyed the plane, which it claims was bringing arms to the RSF.
+  summary: An Ilyushin Il-76 cargo plane reportedly belonging to the Rapid Support Forces was destroyed after landing at Nyala Airport. Sudan says it destroyed the plane, which it claims was bringing arms
+    to the RSF.
   confidence: C
   sources:
   - url: https://defence-blog.com/sudan-says-it-destroyed-cargo-plane-bringing-arms-to-rsf/?amp
@@ -57,4 +70,3 @@ items:
     date: '2026-12-06'
     tier: 4
   why: Sudanese state strike on an RSF arms supply line; only a weak source, so confirm before use.
-# END
