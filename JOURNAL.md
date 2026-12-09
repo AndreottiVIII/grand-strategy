@@ -1,5 +1,17 @@
 # Journal
 
+## 2026-12-09 · W50, written step by step: window 27 November - 9 December (W49 was not called)
+
+Davide: "aggiornamento settimanale, vai". Two weeks in one: datasets and GDELT first, four Haiku portal passes (27-30 Nov,
+1-3 Dec, 4-6 Dec, 7-9 Dec) writing the inbox item by item, the watch dates with a real day (Spain's election of 29 Nov:
+Sonnet; the Duterte trial at the ICC of 30 Nov and Estonia's crossings closed from 1 Dec: Haiku), triage by click,
+deltas, review, translation, push. The "end of 2026 (month assumed December)" watch items are left for the last cycle
+of December. Each stage is appended when it closes.
+
+- Stage 1, datasets: running in the background.
+- Stage 2, portal pass: four Haiku (low) running, files `data/inbox/2026-W50-portal-<days>.yaml`.
+- Watch dates: Sonnet (high) on ESP, Haiku (low) on PHL and EST, running.
+
 ## 2026-11-26 · W48, written step by step: window 20-26 November
 
 Davide: "update settimale che ci mangiamo un po' di token". Same shape as W47: datasets and GDELT first, two Haiku
