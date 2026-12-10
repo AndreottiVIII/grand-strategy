@@ -170,3 +170,26 @@ relations:
       publisher: France 24
       date: '2026-11-27'
       tier: 3
+
+  - to: COD
+    layer: action
+    type: incident
+    summary: "On 23 November 2026 army chief Gen. Muhoozi posted on X that Uganda would take Walikale (North Kivu) if the FRN (ex-M23) did not, and demanded the unconditional surrender of Isiro airport (Haut-Uele). Kinshasa summoned the Ugandan head of mission on 24 November. Threat, not operation: no Ugandan move on Walikale is reported in the sources."
+    since: '2026-11-23'
+    until: null
+    last_verified: '2026-12-10'
+    confidence: B
+    sources:
+      - {url: "https://www.france24.com/en/africa/20261127-uganda-withdraw-troops-dr-congo-town-after-army-chief-threat-row", title: "Uganda to withdraw troops from DR Congo town after army chief threat row", publisher: "France 24", date: "2026-11-27", tier: 3}
+      - {url: "https://www.monitor.co.ug/uganda/news/national/kampala-responds-to-kinshasa-summons-backs-gen-muhoozi-on-eastern-drc-security-5686216", title: "Kampala responds to Kinshasa summons, backs Gen Muhoozi on eastern DRC security", publisher: "Daily Monitor", date: "2026-11", tier: 3}
+
+  - to: COD
+    layer: action
+    type: incident
+    summary: "Gen. Muhoozi reverses the 27 November announcement of a UPDF withdrawal from Lubero, saying on social media that the troops will not leave, on guidance from President Museveni. One Ugandan outlet reports it; no second source found, and the reason for the reversal is not given."
+    since: '2026-11-29'
+    until: null
+    last_verified: '2026-12-10'
+    confidence: C
+    sources:
+      - {url: "https://chimpreports.com/muhoozi-announces-updf-will-stay-in-lubero-reversing-withdrawal-plan/", title: "Muhoozi Announces UPDF Will Stay in Lubero, Reversing Withdrawal Plan", publisher: "Chimpreports", date: "2026-11-29", tier: 4}
