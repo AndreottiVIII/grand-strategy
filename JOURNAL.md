@@ -8,9 +8,32 @@ Sonnet; the Duterte trial at the ICC of 30 Nov and Estonia's crossings closed fr
 deltas, review, translation, push. The "end of 2026 (month assumed December)" watch items are left for the last cycle
 of December. Each stage is appended when it closes.
 
-- Stage 1, datasets: running in the background.
-- Stage 2, portal pass: four Haiku (low) running, files `data/inbox/2026-W50-portal-<days>.yaml`.
-- Watch dates: Sonnet (high) on ESP, Haiku (low) on PHL and EST, running.
+- Stage 1 closed: 932 memberships, 579 recognition rows; GDELT heat 2-8 Dec: hot Kosovo (2.8 times its normal), Syria,
+  Burundi, Angola, Senegal; burning Lebanon, Burundi, Pakistan, Afghanistan, Bolivia, Cuba. Spike rule: Kosovo checked by the
+  coordinator (one extended search): nothing datable in December found, left as unexplained.
+- Watch dates: Spain (Sonnet, 8 calls): PP 134 seats, PSOE 116-117, Vox 52 (provisional, 99.99% counted); Sanchez conceded
+  and left the PSOE leadership; caretaker cabinet, Cortes constituted 23 Dec (new watch), investiture aimed at 15-20 Jan;
+  objective 5 and constraint 1 edited, dated reading, nine stance notes dated, no trend moved (no act yet). Philippines
+  (Haiku): the Duterte trial opened at the ICC on 30 Nov (not guilty plea; fit to stand trial since 8 Oct), no Philippine
+  act, watch item removed. Estonia (Haiku): four road crossings (Narva, Koidula, Luhamaa, Saatse) closed from 1 Dec for an
+  indefinite period, review after six months (Police and Border Guard Board notice of 26 Nov, A); the November rows said
+  three, corrected; Russia only promised counter-measures (Zakharova, 2 Dec), no act.
+- Stage 2, portal pass: four Haiku (low), 9 + 9 + 4 + 5 = 27 rows, all read with curl. The fortnight: Houthi fire on Riyadh
+  four times (Asir 29 Nov, the capital's centre 3 Dec "for the first time", Al Faisaliah tower 6 Dec, Kingdom Centre 8 Dec)
+  and Saudi strikes in return; 100 Pakistani troops to Saudi Arabia under the 2025 pact (29 Nov); Denmark signs into
+  France's nuclear deterrence plan (3 Dec); a Russian drone damages the German embassy in Kyiv (2 Dec); Pakistani air
+  raids on Nimruz (7 Dec); Bangladesh summons India's charge over alleged drones (8 Dec); Uganda threatens Walikale then
+  withdraws from Lubero (27 Nov); Israel kills Hamas commander Nafez Sabih (6 Dec); Houthi strike kills four Syrian
+  officers at a Saudi base (3 Dec).
+- Checks by the coordinator (extended search): the US F-16 lost near Hormuz on 4 Dec was friendly fire per CENTCOM (row not
+  applied); the "nine Indian drones" over Bangladesh are a Bangladeshi claim denied by India, so the row became Dhaka's
+  summons of 8 Dec at C; the Pakistani deployment is a presence with a number (100), not a new guarantee; the "Quad" the UAE
+  left is the Sudan group, not the Indo-Pacific one (row not applied, wrong id); the ITLOS ruling on the Sea Lion project
+  (28 Nov) goes into Argentina's Falklands objective as a dated sentence (Haiku), not as a row.
+- Stage 3, triage: Davide "Tutte e 24" and deltas on Saudi Arabia + Pakistan, Denmark + France, Germany, plus
+  Pakistan-Afghanistan and Uganda-Congo. 24 rows applied; build OK, 10440 relations.
+- Stage 4, deltas: the coordinator reads the seven key articles in the browser pane first (France 24/AFP, Reuters, Al Jazeera,
+  BBC) and hands the facts to the agents in `tools/briefs/w50-*.md`.
 
 ## 2026-11-26 · W48, written step by step: window 20-26 November
 
