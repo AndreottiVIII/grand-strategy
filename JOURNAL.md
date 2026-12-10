@@ -43,6 +43,12 @@ of December. Each stage is appended when it closes.
   notes dated; no official Danish text found. Germany (Sonnet, 4 calls): the summons of the Russian ambassador held on 3 Dec
   (row, B), Pistorius's IRIS-T pledge to Ukraine (row, B), reading on the strike as a test of resolve; DEU -> RUS rival
   cooling and DEU -> UKR partner unchanged.
+- France (Sonnet, 6 calls): the 3 Dec Danish framework and a Dutch one of 2 Dec (Elysee joint statement, tier 1) that the
+  portal had not listed, written into objective 1, the diplomatic means, two rows (FRA -> DNK, FRA -> NLD) and a new
+  FRA -> DNK stance (ally, warming, B; for the review); reading on the umbrella becoming a European instrument built country by
+  country, the paradox of a sole-decision deterrent being shared. A Haiku writes the Dutch side (NLD -> FRA).
+- Review (Sonnet) started on the eight cards already closed (ESP, EST, PHL, ARG, UGA, DNK, DEU, FRA); SAU, PAK, COD, AFG,
+  NLD follow when their deltas close.
 
 ## 2026-11-26 · W48, written step by step: window 20-26 November
 
