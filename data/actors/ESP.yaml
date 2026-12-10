@@ -8,10 +8,10 @@ seat: Madrid
 regions: ['western-south-europe']
 card: full
 tier: protagonist
-last_verified: 2026-10-12
+last_verified: 2026-12-09
 watch:
-  - date: 2026-11-29
-    what: "Snap general election called for 29 Nov 2026"
+  - date: 2026-12-23
+    what: "Cortes Generales constituted (the only confirmed date); the King's consultations are not expected before 28 Dec and the PP aims at a Feijoo investiture debate between 15 and 20 Jan 2027, with Vox in or outside the cabinet still open"
   - date: 2028-01-01
     what: "Bay of Biscay interconnector with France due 2028 (year only)"
 dataset: wikidata
@@ -48,9 +48,11 @@ grand_strategy:
         - {url: "https://www.aljazeera.com/news/2026/3/2/spain-refuses-to-let-us-use-bases-for-iran-attacks", title: "Spain refuses to let US use bases for Iran attacks", publisher: "Al Jazeera", date: 2026-03-02, tier: 3}
         - {url: "https://www.elobservador.com.uy/espana/actualidad/pedro-sanchez-afirma-que-espana-no-participara-la-junta-paz-gaza-propuesta-trump-n6032030", title: "Pedro Sanchez says Spain will not take part in the Gaza Board of Peace proposed by Trump", title_original: "Pedro Sanchez afirma que Espana no participara en la Junta de Paz para Gaza propuesta por Trump", lang: es, publisher: "El Observador", date: 2026-01-23, tier: 3}
     - rank: 5
-      text: "Stay in office and keep the territorial settlement together: a minority coalition (PSOE and Sumar) that needs Catalan, Basque and other regional votes, with a snap general election called for 29 November 2026 after the housing decrees fell, and Puigdemont's return now cleared by the Constitutional Court."
+      text: "Whoever governs must hold the territorial settlement together. The minority coalition (PSOE and Sumar) that needed Catalan, Basque and other regional votes lost the snap election of 29 November 2026 (provisional count: PP 134 seats with its Navarrese partner UPN, PSOE 116-117, Vox 52); Sanchez conceded and left the PSOE leadership, his cabinet is caretaker, and PP and Vox together hold 184-186 of 350 seats, so the regional parties are now an opposition bloc. Puigdemont's return was cleared by the Constitutional Court in October."
       confidence: A
       sources:
+        - {url: "https://blogs.lse.ac.uk/europpblog/2026/12/01/what-happened-in-spains-2026-general-election/", title: "What happened in Spain's 2026 general election?", publisher: "LSE European Politics and Policy blog (Alejandro Fernandez-Roldan)", date: 2026-12-01, tier: 2}
+        - {url: "https://mapaelectoral.es/elecciones/resultados-elecciones-generales-2026/", title: "Results of the 2026 general election (99.99% counted, Interior Ministry data, excluding the vote abroad)", title_original: "Resultados elecciones generales 2026 (29N)", lang: es, publisher: "Mapa Electoral", date: 2026-12-04, tier: 4}
         - {url: "https://www.aljazeera.com/amp/news/2026/10/5/spanish-prime-minister-pedro-sanchez-announces-snap-election", title: "Spanish Prime Minister Pedro Sanchez announces snap election", publisher: "Al Jazeera", date: 2026-10-05, tier: 3}
         - {url: "https://www.aljazeera.com/news/2026/10/6/catalan-separatist-leader-puigdemont-to-return-home-after-warrant-lifted", title: "Catalan separatist leader Puigdemont to return home after warrant lifted", publisher: "Al Jazeera", date: 2026-10-06, tier: 3}
         - {url: "https://en.ara.cat/politics/junts-members-endorse-breaking-with-sanchez-with-87-support_1_5546089.html", title: "Junts members endorse breaking with Sanchez with 87% support", publisher: "Ara", date: 2025-10, tier: 3}
@@ -94,9 +96,12 @@ grand_strategy:
         - {url: "https://www.euronews.com/my-europe/2026/04/14/spain-strengthens-ties-with-china-as-sanchez-backs-beijings-middle-east-role", title: "Spain strengthens ties with China as Sanchez backs Beijing's Middle East role", publisher: "Euronews", date: 2026-04-14, tier: 3}
 
   constraints:
-    - text: "A fragile parliamentary base: no majority of its own, Junts (the Catalan right-nationalists) broke with the government in October 2025, no new budget is passing, and the snap election of 29 November 2026 points, in current polls, to a PP-led coalition with Vox that would put the far right in central government for the first time since Franco. Every foreign-policy line is read as an election move."
+    - text: "A parliament that has just changed hands: the Sanchez minority (no budget, Junts out since October 2025) lost the snap election of 29 November 2026, and PP and Vox hold 184-186 of 350 seats. The binding constraint is now the PP-Vox bargain: Feijoo needs Vox for the investiture (expected mid-January 2027), Vox may or may not enter the cabinet (it would be the first far-right party in a Spanish national government since the restoration of democracy), and the two disagree on Morocco, Israel and spending. Until then a caretaker cabinet cannot change the foreign-policy lines, only keep them."
       confidence: A
       sources:
+        - {url: "https://blogs.lse.ac.uk/europpblog/2026/12/01/what-happened-in-spains-2026-general-election/", title: "What happened in Spain's 2026 general election?", publisher: "LSE European Politics and Policy blog (Alejandro Fernandez-Roldan)", date: 2026-12-01, tier: 2}
+        - {url: "https://www.democrata.es/en/politics/enlargement-feijoo-considers-it-very-complicated-to-hold-the-investiture-before-three-kings-day-due-to-the-christmas-calendar/", title: "Feijoo considers it very complicated to hold the investiture before Three Kings' Day", publisher: "Democrata (agency copy)", date: 2026-12-06, tier: 4}
+        - {url: "https://www.gmfus.org/news/conservative-spain-neither-maverick-nor-anchor", title: "A Conservative Spain, Neither Maverick Nor Anchor", publisher: "German Marshall Fund of the United States (Kristina Kausch)", date: 2026-11-18, tier: 2}
         - {url: "https://www.aljazeera.com/amp/news/2026/10/5/spanish-prime-minister-pedro-sanchez-announces-snap-election", title: "Spanish Prime Minister Pedro Sanchez announces snap election", publisher: "Al Jazeera", date: 2026-10-05, tier: 3}
         - {url: "https://en.ara.cat/politics/junts-members-endorse-breaking-with-sanchez-with-87-support_1_5546089.html", title: "Junts members endorse breaking with Sanchez with 87% support", publisher: "Ara", date: 2025-10, tier: 3}
     - text: "Corruption cases in the party and the family: the Koldo/Abalos/Cerdan mask and public-works cases (Abalos resigned his seat in January 2026 and was tried at the Supreme Court from April), Begona Gomez sent to a jury trial on 21 Sep 2026 for embezzlement and influence peddling. They hand the opposition, and Israeli ministers, a line against the government's moral claims."
@@ -187,3 +192,38 @@ grand_strategy:
     strategy, and the snap election of 29 Nov 2026 makes every position here
     provisional: polls point to a PP-led government with Vox, whose foreign
     line on Gaza, Iran and Latin America would likely differ.
+
+    After the election of 29 November 2026 (read on 9 December): the polls
+    were right and the rest of this card describes a government that has
+    lost. On the provisional count the PP won 134 seats (33.0%, including two
+    from its Navarrese partner UPN), the PSOE 116-117 (28.9%), Vox 52 (16.1%,
+    plus 19), so PP and Vox together hold 184-186 of 350 and can invest
+    Feijoo without a single regional vote; Sanchez conceded and left the
+    PSOE leadership. No government exists yet: the Sanchez cabinet is
+    caretaker, the Cortes meet on 23 December, the King's consultations are
+    not expected before 28 December and an investiture debate is aimed at
+    15-20 January 2027, with Vox in or outside the cabinet still open.
+    What changes for the strategy is the direction of the pendulum, not yet
+    the acts. Madrid's weak point was that its cheap legal gestures made it
+    the one ally Trump names; a PP government would sell the same geography
+    in a different currency: an Atlanticist reset (Rota and Moron likely
+    reopened, no spending target before an audit of the public finances,
+    which is a softer 'no' than 2.1%, not a yes to 5%), an arms embargo on
+    Israel it could seek to repeal while staying noncommittal on the
+    recognition of Palestine (Vox would reverse it), a cautious China
+    de-risking, and a Latin America line that backs the transitions in
+    Venezuela, Cuba and Nicaragua. The first reactions (Trump: 'great news',
+    Sa'ar: rebuild relations, Milei, Kast, Macron and the EU leaders polite)
+    show who expects to gain. The two files that can break the new
+    arrangement are the ones Vox owns: Morocco (Vox wants the 1991 treaty
+    suspended unless Rabat recognises Ceuta and Melilla; the PP calls that
+    excessive and seeks balance between Rabat and Algiers, without having
+    promised to keep the 2022 Sahara line) and Gibraltar (the PP wants the
+    UK-EU treaty reviewed, Vox wants international pressure, while the EPP
+    backs the treaty and Picardo says Gibraltar has nothing to fear). A new
+    Ceuta surge, which Madrid cannot stop without Moroccan police, would be
+    the test of a coalition that must also decide the Mercosur and
+    migration votes in the Council if Vox takes a ministry. Until a cabinet
+    is sworn in, every objective above stands as the outgoing government's
+    line and the stances stay as graded; the edits to watch are those of the
+    first foreign minister's first calls.

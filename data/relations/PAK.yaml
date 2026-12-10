@@ -918,3 +918,34 @@ relations:
     tier: 3
   to: QAT
   mirrored_from: QAT
+- to: AFG
+  layer: action
+  type: incident
+  summary: Pakistani airstrikes hit a security outpost in Nimruz Province, Afghanistan, killing at least three security personnel and injuring four others (Reuters, 8 December 2026).
+  since: 2026-12-07
+  until: null
+  last_verified: '2026-12-10'
+  confidence: B
+  sources:
+  - url: https://www.reuters.com/world/asia-pacific/pakistani-airstrikes-kill-least-3-security-personnel-afganistans-nimroz-province-2026-12-08/
+    title: Pakistani airstrikes kill at least 3 security personnel in Afghanistan's Nimroz province
+    publisher: Reuters
+    date: '2026-12-08'
+    tier: 3
+- to: SAU
+  layer: dependency
+  type: military_presence
+  summary: Pakistan deployed 100 army troops from the Lahore Corps to Saudi Arabia on 29 Nov 2026 under the Saudi-Pakistani mutual defence agreement (September 2025), to strengthen Saudi defences against
+    Houthi attacks; the first deployment under the pact.
+  since: 2026-11-29
+  until: null
+  last_verified: '2026-12-10'
+  confidence: B
+  value: 100
+  unit: pakistani_troops_deployed_to_saudi_arabia_29_nov_2026
+  sources:
+  - url: https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis
+    title: Pakistan sends troops to Saudi Arabia to boost defences against Houthis
+    publisher: Al Jazeera
+    date: '2026-11-29'
+    tier: 3
