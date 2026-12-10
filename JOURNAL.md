@@ -70,6 +70,24 @@ of December. Each stage is appended when it closes.
   change); nothing written today.
 - Review (Sonnet, two agents): ESP, EST, PHL, ARG, UGA, DNK, DEU, FRA; then SAU, PAK, COD, AFG, NLD. Stage 5 follows:
   reciprocals, build, Italian, push.
+- Review results (`tools/briefs/review/delta-2026-W50.md`). First agent: Spain's result sources are a blog (LSE) and an
+  aggregator, so objective 5 and the constraint go from A to B and the "Interior data" wording is gone; Estonia's four
+  crossings confirmed, the earlier "three" kept as a trace; Argentina's 18-3 confirmed by several sources; Uganda's two rows
+  (the X threat, a statement, and the Chimpreports revocation, tier 4 unconfirmed) deleted and kept in the text as
+  unconfirmed; Germany's IRIS-T row deleted (a pledge is not an agreement) and moved to the note; Denmark-France: "first
+  act" and "Elysee" and "2027 steps" cut as unsourced, the declaration described as non-binding, the FRA -> DNK stance kept
+  as redundant with the NATO floor but carrying trend and bond. Second agent: Saudi Arabia's 8,000-troops row from B to C
+  (five anonymous Reuters sources, no official confirmation), the 10 Dec paragraph rewritten with only what is new, the 3 Dec
+  row corrected (debris hit a tower, not a clean interception), the Rubio quote verified on Arab News; Pakistan's crossings
+  rows with full dates, "first deployment under the pact" cut as unsourced; Afghanistan's Nushki dated 8 Dec on both sides,
+  Reuters via the Daily Star added; Congo's summons date is 24 Nov in both sources, the asymmetry with Uganda's stable trend
+  justified (each side moves on its own act); the Netherlands' NLD -> FRA row to A and the stance to B with two tier 1 sources.
+  No grade changed in the cycle; `reciprocate.py` wrote nothing new (56 co-member pairs keep the dataset floor). Build OK:
+  4525 stances, 10449 relations, 161 warnings.
+- For Davide: whether a signed but non-binding declaration of intent (France-Denmark, France-Netherlands) stays
+  `action/agreement` or needs a type of its own, and whether the hand-written FRA -> DNK stance should stay beside the NATO
+  floor.
+- Stage 5: 22 new card texts to Italian (Sonnet), then merge, build, push.
 
 ## 2026-11-26 · W48, written step by step: window 20-26 November
 
