@@ -58,6 +58,18 @@ of December. Each stage is appended when it closes.
   Islamabad's version comes from minister Tarar. Afghanistan (Haiku, 2 calls): the Nushki strike claimed by Kabul and denied
   by Islamabad as an AFG -> PAK incident row at C with both versions; grade and trend unchanged; the Haiku flags that
   "cooling" on a relation already at open strikes deserves the reviewer's eye.
+- Saudi Arabia (Sonnet, 6 calls): objective 5 (Yemen) with the Houthi offer via Oman of 29 Nov and the coalition line of
+  30 Nov (UN roadmap, Aden a red line, pressure until the Houthis return to the table), the Pakistani troops in the means (the
+  8,000 of Reuters in May unconfirmed by official texts), the air-defence constraint with the two hits despite interceptions,
+  a reading paragraph on the double quiet of 2022-2023 undone and the Mecca pact real but small; SAU -> nsa-houthis kept rival
+  cooling (the aim is the table, not the Houthis' defeat), SAU -> PAK ally warming; two coalition rows (Ras Isa 29 Nov,
+  Saada 9 Dec); no Saudi act toward Iran after 3 Dec. Netherlands (Haiku, 2 calls): the 2 Dec framework with France as a
+  NLD -> FRA row (Elysee and Dutch government, tier 1), note and reading dated.
+- Israel: the Knesset votes confidence in the Eisenkot government today at 17:30 (Times of Israel liveblog read in the browser
+  at the time of the review, vote not yet held): if it passes, the ISR card gets its delta in the next cycle (government
+  change); nothing written today.
+- Review (Sonnet, two agents): ESP, EST, PHL, ARG, UGA, DNK, DEU, FRA; then SAU, PAK, COD, AFG, NLD. Stage 5 follows:
+  reciprocals, build, Italian, push.
 
 ## 2026-11-26 · W48, written step by step: window 20-26 November
 

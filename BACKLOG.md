@@ -21,6 +21,15 @@
 - ~~2026-11-20 · **From the warnings report**~~ DONE 2026-11-26 (Sonnet): CAF->CMR row and stance written from Cameroon's sources; IRN->VEN and VEN->IRN 2022 plan retyped `action/agreement`; GUY->SUR stance written (Tigri claim, structural); ONTOLOGY mirror text aligned to the code. **Left**: HND->NIC `rival` looks unsupported (HND's sources are an ICJ page and a maritime treaty item; a 2021 boundary treaty was ratified in March 2024): review the grade (partner or neutral) with the hand. The unconfirmed USA-Venezuela "treaty" rows of 18 Nov were deleted on 20 Nov (talks only, no second source).
 - 2026-11-19 · **Build warnings 146 -> 177** after the evening wave (new neighbour stances: partner-of-an-adversary's-ally checks and the like): read them and justify or regrade. Remaining neighbour gaps: MOZ-MDG, ZMB-NAM, COD-SDN, CMR-COG, COG-CAF; France and Venezuela (7 unread each) not yet done.
 - ~~2026-11-19 · **Borders dataset**~~ DONE 2026-11-26: `tools/datasets/borders_check.py` (P47 against the Natural Earth geometry), six false pairs excluded in `borders.py`. Left for a human: Albania-Serbia (Kosovo), Afghanistan-India (Kashmir), Djibouti-Somalia (Somaliland), the maritime-only pairs; report in `data/datasets/wikidata/borders_check.txt`.
+- 2026-12-10 · **After W50**: the Israeli confidence vote on the Eisenkot government (10 Dec, 17:30): if sworn in, an ISR
+  delta (government change, Sonnet) and the ISR -> counterparts notes; the assassination attempt on Colombia's president
+  by drone (10 Dec, Sa'ar's condemnation) for the next portal window; Lana Nusseibeh (UAE) pulling ahead in the UN
+  Secretary-General race, vote planned 11 Dec, Guterres leaves 31 Dec (org-un and ARE cards); the "end of 2026 (month assumed
+  December)" watch items of about fifteen cards (BGD Ganges treaty, CAN submarines, CHE UBS, CZE Dukovany, EGY IMF 15 Dec,
+  HTI election 13 Dec, LBN UNIFIL 31 Dec, LBR UNSC presidency, MDA Moldovagaz, MNE chapters, MOZ IMF, NAM constitution, SSD
+  election 22 Dec, SWE Gripens, TUR Akkuyu, CYP presidency) for the last cycle of December; the Kosovo GDELT spike of 2-8 Dec
+  (2.8 times) unexplained; whether the UPDF left Lubero; the Pakistan-Afghanistan talks channel after Nimroz; the Danish and
+  French official texts of 3 Dec; Spain's investiture (Cortes 23 Dec, debate aimed at 15-20 Jan 2027).
 - 2026-11-26 · **After W48**: the Australia-Solomon Islands treaty text (consultation clauses, entry into force) and the
   fate of the 2022 China pact in early 2027 (SLB -> AUS grade to revisit then); a US or Treasury source for the Hungary
   waiver extension of 17 Nov (TASS only, C); HND -> NIC `rival` to review by hand; the GDELT spikes of Vanuatu, Panama and
