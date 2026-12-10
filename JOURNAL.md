@@ -87,7 +87,11 @@ of December. Each stage is appended when it closes.
 - For Davide: whether a signed but non-binding declaration of intent (France-Denmark, France-Netherlands) stays
   `action/agreement` or needs a type of its own, and whether the hand-written FRA -> DNK stance should stay beside the NATO
   floor.
-- Stage 5: 22 new card texts to Italian (Sonnet), then merge, build, push.
+- Davide's decisions (10 Dec): a signed but non-binding declaration of intent stays `action/agreement`, with the note saying
+  "non-binding" (no change to the vocabulary; valid for future cases); the hand-written FRA -> DNK stance stays beside the
+  NATO floor, as for the other hand-written NATO pairs, because it carries the trend and the bond.
+- Stage 5 closed: 22 card texts in Italian (Sonnet), merged, build OK, pushed. Tokens for the fortnight about 2.9M (Haiku
+  1.2M, Sonnet 1.4M, coordination and translation). Total 55.1M.
 
 ## 2026-11-26 · W48, written step by step: window 20-26 November
 
