@@ -34,6 +34,15 @@ of December. Each stage is appended when it closes.
   Pakistan-Afghanistan and Uganda-Congo. 24 rows applied; build OK, 10440 relations.
 - Stage 4, deltas: the coordinator reads the seven key articles in the browser pane first (France 24/AFP, Reuters, Al Jazeera,
   BBC) and hands the facts to the agents in `tools/briefs/w50-*.md`.
+  Reuters pages answer 401 to the browser pane and the BBC needs a reason we do not have, so those facts came from extended
+  searches (Al Jazeera, France 24, CNBC, TRT, AP via ABC) and the agents cite those.
+- Argentina (Haiku): the ITLOS ruling of 28 Nov (Sea Lion, request of 13 Oct rejected 18-3) dated into the Falklands objective
+  and the GBR note (AFP, MercoPress). Uganda (Haiku, 3 calls): reading on the deployment sold as anti-ADF and read from
+  Kinshasa as a second Rwanda; rows for Muhoozi's threat (23 Nov, B) and the revoked withdrawal (29 Nov, Chimpreports, C);
+  grades unchanged. Denmark (Haiku, 2 calls): reading on the 3 Dec declaration, FRA (ally, warming) and USA (reluctant_ally)
+  notes dated; no official Danish text found. Germany (Sonnet, 4 calls): the summons of the Russian ambassador held on 3 Dec
+  (row, B), Pistorius's IRIS-T pledge to Ukraine (row, B), reading on the strike as a test of resolve; DEU -> RUS rival
+  cooling and DEU -> UKR partner unchanged.
 
 ## 2026-11-26 · W48, written step by step: window 20-26 November
 
