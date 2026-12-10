@@ -49,6 +49,15 @@ of December. Each stage is appended when it closes.
   country, the paradox of a sole-decision deterrent being shared. A Haiku writes the Dutch side (NLD -> FRA).
 - Review (Sonnet) started on the eight cards already closed (ESP, EST, PHL, ARG, UGA, DNK, DEU, FRA); SAU, PAK, COD, AFG,
   NLD follow when their deltas close.
+- DR Congo (Haiku, 3 calls): the summons of the Ugandan head of mission (24 Nov per the communique, 26 Nov per Radio Okapi) as
+  a COD -> UGA incident row (B), COD -> UGA trend stable -> cooling with the sources, reading dated. Pakistan (Sonnet,
+  6 calls): the 100 Lahore Corps troops in the military means and the patrons' constraint (Foreign Office of 4 Dec: they stay
+  in Saudi territory for the kingdom's self-defence), the Nimroz strike after the Reko Diq mine attack of 5 Dec in the
+  coercive means, a reading paragraph on the paradox (defending Riyadh while bombing Kabul); PAK -> SAU ally warming, PAK ->
+  AFG rival cooling unchanged; a row on Torkham and Chaman closed to trade since 12 Oct 2025 (C); no ISPR communique found,
+  Islamabad's version comes from minister Tarar. Afghanistan (Haiku, 2 calls): the Nushki strike claimed by Kabul and denied
+  by Islamabad as an AFG -> PAK incident row at C with both versions; grade and trend unchanged; the Haiku flags that
+  "cooling" on a relation already at open strikes deserves the reviewer's eye.
 
 ## 2026-11-26 · W48, written step by step: window 20-26 November
 
